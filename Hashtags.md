@@ -161,7 +161,7 @@ Adds the specified quantity of item to the character's inventory. If a quantity 
 
 `#buy` `(buy_quantity)` `buy_item` `(sell_quantity)` `sell_item`<br>
 Synonyms: purchase, barter, trade, swap, exchange<br>
-Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. Quotes are necessary for items with spaces. The words for, with, the, a, and an are ignored. Quotes are necessary for items with spaces in the name.
+Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. Quotes are necessary for items with spaces in the name. The words for, with, the, a, and an are ignored.
 
 `#sell` `(sell_quantity)` `sell_item` `(buy_quantity)` `buy_item`<br>
 Just like `#buy`, but with the parameters reversed. Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. The words for, with, the, a, and an are ignored. Quotes are necessary for items with spaces in the name.
@@ -176,7 +176,7 @@ Removes the quantity of item from the character's inventory and adds it to the o
 
 `#renameitem` `original_name` `new_name`<br>
 Synonyms: renameobject, renamegear, renameequipment<br>
-Renames the item indicated by original_name to the new_name. The quantity remains the same.
+Renames the item indicated by original_name to the new_name. The quantity remains the same. Quotes are necessary for items with spaces in the name.
 
 `#inventory`<br>
 Synonyms: inv, backpack, gear, showinv, showinventory, viewinventory, viewinv<br>
