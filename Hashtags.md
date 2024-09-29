@@ -142,77 +142,76 @@ Synonyms: "setmeleestat", "setmeleestatistic", "changemeleestat", "changemeleest
 Sets the character's ability modifier that affects melee attacks.
 
 `#setrangedability` `ability`<br>
-Synonyms: "setrangedstat", "setrangedstatistic", "setrangedability", "changerangedstat", "changerangedstatistic", "changerangedability"<br>
+Synonyms: "setrangedstat", "setrangedstatistic", "changerangedstat", "changerangedstatistic", "changerangedability"<br>
 Sets the character's ability modifier that affects ranged attacks.
 
 
 # Skills
 `#setskill` `skill` `(ability)` `value`<br>
-Synonyms: "setskill", "changeskill", "updateskill", "skill"<br>
+Synonyms: "changeskill", "updateskill", "skill"<br>
 Adds the skill to the character if necessary, and associates it with the specified ability and value. The ability is optional only if this is an existing skill. New skills need an ability specified.
 
 `#showskills`<br>
-Synonyms: "showskills", "skills"<br>
+Synonyms: "skills"<br>
 Shows the character's list of skills
 
 `#removeskill`<br>
-Synonyms: "removeskill", "deleteskill", "cancelskill"<br>
+Synonyms: "deleteskill", "cancelskill"<br>
 Removes the skill from the character's list of skills.
 
 `#clearskills`<br>
 Removes all skills from the character.
 
-
 # Inventory
 `#take` `(quantity)` `item`<br>
-Synonyms: "take", "steal", "get", "grab", "receive", "loot"<br>
+Synonyms: "steal", "get", "grab", "receive", "loot"<br>
 Adds the specified quantity of item to the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored.
 
 `#buy` `(buy_quantity)` `buy_item` `(sell_quantity)` `sell_item`<br>
-Synonyms: "buy", "purchase", "barter", "trade", "swap", "exchange"<br>
+Synonyms: "purchase", "barter", "trade", "swap", "exchange"<br>
 Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. Quotes are necessary for items with spaces. The words for, with, the, a, and an are ignored.
 
 `#sell` `(sell_quantity)` `sell_item` `(buy_quantity)` `buy_item`<br>
 Just like `#buy`, but with the parameters reversed. Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. The words for, with, the, a, and an are ignored.
 
 `#drop` `(quantity or all|every)` `item`<br>
-Synonyms: "remove", "discard", "drop", "leave", "dispose", "toss", "throw", "throwaway", "trash", "donate", "eat", "consume", "use", "drink", "pay"<br>
+Synonyms: "remove", "discard", "leave", "dispose", "toss", "throw", "throwaway", "trash", "donate", "eat", "consume", "use", "drink", "pay"<br>
 Removes the specified quantity of item from the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored.
 
 `#give` `other_character` `(quantity or all|every)` `item`<br>
-Synonyms: "give", "handover", "hand", "gift"<br>
+Synonyms: "handover", "hand", "gift"<br>
 Removes the quantity of item from the character's inventory and adds it to the other_character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored.
 
 `#inventory`<br>
-Synonyms: "inv", "inventory", "backpack", "gear", "showinv", "showinventory", "viewinventory", "viewinv"<br>
+Synonyms: "inv", "backpack", "gear", "showinv", "showinventory", "viewinventory", "viewinv"<br>
 Shows the items in the inventory of the character.
 
 `#clearinventory`<br>
-Synonyms: "clearinventory", "clearinv", "emptyinventory", "emptybackpack", "clearbackpack", "emptygear", "cleargear"<br>
+Synonyms: "clearinv", "emptyinventory", "emptybackpack", "clearbackpack", "emptygear", "cleargear"<br>
 Removes all items from the character's inventory.
 
 
 # Spells
 `#learnspell` `spell`<br>
-Synonyms: "learnspell", "learnmagic", "learnincantation", "learnritual", "memorizespell", "memorizemagic", "memorizeincantation", "memorizeritual", "learnsspell", "learnsmagic", "learnsincantation", "learnsritual", "memorizesspell", "memorizesmagic", "memorizesincantation", "memorizesritual", "learn"<br>
+Synonyms: "learnmagic", "learnincantation", "learnritual", "memorizespell", "memorizemagic", "memorizeincantation", "memorizeritual", "learnsspell", "learnsmagic", "learnsincantation", "learnsritual", "memorizesspell", "memorizesmagic", "memorizesincantation", "memorizesritual", "learn"<br>
 Adds the specified spell to the character's spellbook. Creates a story card if necessary.
 
 `#forgetSpell`<br>
-Synonyms: "forgetspell", "forgetmagic", "forgetincantation", "forgetritual", "forgetsspell", "forgetsmagic", "forgetsincantation", "forgetsritual", "deletespell", "deletemagic", "deleteincantation", "deleteritual", "deletesspell", "deletesmagic", "deletesincantation", "deletesritual", "cancelspell", "cancelmagic", "cancelincantation", "cancelritual", "cancelsspell", "cancelsmagic", "cancelsincantation", "cancelsritual", "removespell", "removemagic", "removeincantation", "removeritual", "removesspell", "removesmagic", "removesincantation", "removesritual", "forget"<br>
+Synonyms: "forgetmagic", "forgetincantation", "forgetritual", "forgetsspell", "forgetsmagic", "forgetsincantation", "forgetsritual", "deletespell", "deletemagic", "deleteincantation", "deleteritual", "deletesspell", "deletesmagic", "deletesincantation", "deletesritual", "cancelspell", "cancelmagic", "cancelincantation", "cancelritual", "cancelsspell", "cancelsmagic", "cancelsincantation", "cancelsritual", "removespell", "removemagic", "removeincantation", "removeritual", "removesspell", "removesmagic", "removesincantation", "removesritual", "forget"<br>
 Removes the specified spell from the character's spellbook
 
 `#clearspells`<br>
-Synonyms: "clearspells", "clearmagic", "clearincantations", "clearrituals", "forgetallspells", "forgetallmagic", "forgetallincantation", "forgetallritual"<br>
+Synonyms: "clearmagic", "clearincantations", "clearrituals", "forgetallspells", "forgetallmagic", "forgetallincantation", "forgetallritual"<br>
 Removes all spells from the character's spellbook.
 
 `#spellbook`<br>
-Synonyms: "spellbook", "spells", "listspells", "showspells", "spelllist", "spellcatalog", "spellinventory"<br>
+Synonyms: "spells", "listspells", "showspells", "spelllist", "spellcatalog", "spellinventory"<br>
 Shows the list of spells that the character has learned.
 
 
 # Danger Zone
 `#reset`<br>
-Synonyms: "reset", "cleandata", "cleardata", "resetdata", "resetsettings", "clearsettings", "profile"<br>
+Synonyms: "cleandata", "cleardata", "resetdata", "resetsettings", "clearsettings", "profile"<br>
 Removes all characters and changes all settings to their defaults. Use with caution!
 
 
