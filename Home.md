@@ -1,4 +1,4 @@
 Welcome to Hashtag DnD.
 
-Learn how to use hashtags
+Learn how to use hashtags<br>
 Complete command list
