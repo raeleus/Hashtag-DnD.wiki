@@ -22,7 +22,7 @@ Removes all notes.
 
 `#removenote` `value`<br>
 Synonyms: erasenote, deletenote, cancelnote<br>
-Removes the specified note as indicated by the number listed in #shownotes.
+Removes the specified note as indicated by the number listed in `#shownotes`.
 
 # Characters
 `#setup`<br>
