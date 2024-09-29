@@ -176,6 +176,7 @@ Removes the quantity of item from the character's inventory and adds it to the o
 
 `#renameitem` `original_name` `new_name`
 Synonyms: renameobject, renamegear, renameequipment
+Renames the item indicated by original_name to the new_name. The quantity remains the same.
 
 `#inventory`<br>
 Synonyms: inv, backpack, gear, showinv, showinventory, viewinventory, viewinv<br>
