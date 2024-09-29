@@ -7,17 +7,17 @@ Rolls a die/dice and shows the result. dice_value can be in the following format
 
 
 `#generatename` `(male|female)` `(fantasy|modern|scifi|nordic)`<br>
-Synonyms: "name", "randomname", "makename", "createname"<br>
+Synonyms: name, randomname, makename, createname<br>
 Retrieves a random name from a list of names in the specified gender and genre
 
 
 `#shownotes`<br>
-Synonyms: "notes", "viewnotes"<br>
+Synonyms: notes, viewnotes<br>
 Shows all the notes.
 
 
 `#note` `message`<br>
-Synonyms: "takenote"<br>
+Synonyms: takenote<br>
 Adds the specified message as a note.
 
 
@@ -25,138 +25,138 @@ Adds the specified message as a note.
 Removes all notes.
 
 `#removenote` `value`<br>
-Synonyms: "erasenote", "deletenote", "cancelnote"<br>
+Synonyms: erasenote, deletenote, cancelnote<br>
 Removes the specified note as indicated by the number listed in #shownotes.
 
 
 # Characters
 `#setup`<br>
-Synonyms: "create", "generate", "start", "begin", "party", "member", "new"<br>
+Synonyms: create, generate, start, begin, party, member, new<br>
 Launches the create character setup.
 
 `#bio`<br>
-Synonyms: "biography", "summary", "character", "charactersheet", "statsheet"<br>
+Synonyms: biography, summary, character, charactersheet, statsheet<br>
 Shows the character's abilities, skills, spells, inventory, and everything else about this character.
 
 `#setclass`<br>
-Synonyms: "class"<br>
+Synonyms: class<br>
 Sets the class of the character for player reference.
 
 `#setsummary`<br>
-Synonyms: "summary"<br>
+Synonyms: summary<br>
 Sets the summary of the character for player reference.
 
 `#sethealth` `value`<br>
 Sets the character's health to specified value. It's capped at the character's max health.
 
 `#heal` `value`<br>
-Synonyms: "mend", "restore"<br>
+Synonyms: mend, restore<br>
 Increases the character's health by the specified value. It's capped at the character's max health.
 
 `#damage` `value`<br>
-Synonyms: "hurt", "harm", "injure"<br>
+Synonyms: hurt, harm, injure<br>
 Decreases the character's health by the specified value. Reaching 0 causes the character to become "unconcious".
 
 `#rest`<br>
-Synonyms: "longrest", "shortrest", "sleep", "nap"<br>
+Synonyms: longrest, shortrest, sleep, nap<br>
 Sets all of the characters' health to their maximums. Use `#shortrest` to only restore half health.
 
 `#setxp` `value`<br>
-Synonyms: "setexperience", "setexp", "setexperiencepoints"<br>
+Synonyms: setexperience, setexp, setexperiencepoints<br>
 Sets the character's experience to the specified value.
 
 `#addxp` `value`<br>
-Synonyms: "addexperience", "addexp", "addexperiencepoints", "experience", "exp", "gainxp", "gainexperience", "xp", "experiencepoints"<br>
+Synonyms: addexperience, addexp, addexperiencepoints, experience, exp, gainxp, gainexperience, xp, experiencepoints<br>
 Increases the character's experience by the specified value. The player is notified if there is a level up.
 
 `#setautoxp` `value`<br>
-Synonyms: "autoxp"<br>
+Synonyms: autoxp<br>
 Automatically increases the experience of all party members when a `#try`, `#attack`, or `#cast` is called. The amount of experience is scaled based on the difficulty class of the check with any check 20 or higher will result in the maximum specified by value. Set to 0 to disable.
 
 `#showautoxp`<br>
 Shows the value of the auto xp.
 
 `#levelup`<br>
-Synonyms: "level"<br>
+Synonyms: level<br>
 Increases the character's experience by the exact amount needed to reach the next level.
 
 `#setdefaultdifficulty` `(difficulty_class or effortless|easy|medium|hard|impossible)`<br>
-Synonyms: "defaultdifficulty", "setdefaultdc", "defaultdc", "setdefaultac", "defaultac", "setdifficulty", "difficulty", "dc"<br>
+Synonyms: defaultdifficulty, setdefaultdc, defaultdc, setdefaultac, defaultac, setdifficulty, difficulty, dc<br>
 Sets the default difficulty for `#check`, `#try`, `#attack`, and `#cast` when a difficulty is not specified. The normal default is 10 (easy)
 
 `#showdefaultdifficulty`<br>
-Synonyms: "defaultdifficulty", "setdefaultdc", "defaultdc", "setdefaultac", "defaultac", "setdifficulty", "difficulty", "dc"<br>
+Synonyms: defaultdifficulty, setdefaultdc, defaultdc, setdefaultac, defaultac, setdifficulty, difficulty, dc<br>
 Shows the default difficulty for `#check`, `#try`, `#attack`, and `#cast` when a difficulty is not specified. The normal default is 10 (easy)
 
 `#showcharacters`<br>
-Synonyms: "showparty", "showteam", "characters", "party", "team"<br>
+Synonyms: showparty, showteam, characters, party, team<br>
 Lists all current characters and their classes/summaries.
 
 `#removecharacter` `name`<br>
-Synonyms: "deletecharacter", "erasecharacter"<br>
+Synonyms: deletecharacter, erasecharacter<br>
 Removes the character that has the indicated name.
 
 
 # Character Checks
 
 `#check` `(ability|skill)` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)`<br>
-Synonyms: "checkstat", "checkstatistic", "checkattribute", "checkability", "checkskill"<br>
+Synonyms: checkstat, checkstatistic, checkattribute, checkability, checkskill<br>
 Rolls a d20 and compares the result (modified by the character's ability/skill) to the specified difficulty
 
 `#try` `(ability|skill)` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)` `task`<br>
-Synonyms: "tryto", "tries", "triesto", "attempt", "attemptto", "attemptsto", "do"<br>
+Synonyms: tryto, tries, triesto, attempt, attemptto, attemptsto, do<br>
 Attempts to do the task based on the character's ability/skill against the specified difficulty.
 
 `#attack` `(ranged)` `(advantage|disadvantage)` `(ac or effortless|easy|medium|hard|impossible)` `target`<br>
-Synonyms: "strike", "ambush", "assault", "fireat", "fireon"<br>
+Synonyms: strike, ambush, assault, fireat, fireon<br>
 Attacks the specified target with a melee (the default) or ranged attack. The roll is compared against the specified AC which will determine if the attack succeeds or misses.
 
 `#cast` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)` `spell` `(target)`<br>
-Synonyms: "castspell", "castmagic", "castincantation", "castritual", "castsspell", "castsmagic", "castsincantation", "castsritual"<br>
+Synonyms: castspell, castmagic, castincantation, castritual, castsspell, castsmagic, castsincantation, castsritual<br>
 Character will cast the indicated spell if the spell is in their spellbook. It will be a targeted spell if a target is indicated. The roll is modified by the spell casting ability of the character. You may type a phrase without quotes for spell such as "cast fire bolt at the giant chicken"
 
 
 # Abilities
 `#setability` `ability` `value`<br>
-Synonyms: "setstat", "setstatistic", "setattribute", "changestat", "changestatistic", "changeattribute", "changeability", "updatestat", "updatestatistic", "updateattribute", "updateability", "stat", "attribute", "ability"<br>
+Synonyms: setstat, setstatistic, setattribute, changestat, changestatistic, changeattribute, changeability, updatestat, updatestatistic, updateattribute, updateability, stat, attribute, ability<br>
 Adds the ability to the character if necessary and sets it to the specified value.
 
 `#showabilities`<br>
-Synonyms: "showstats", "stats", "viewstats", "abilities", "viewabilities", "showstatistics", "statistics", "viewstatistics", "showattributes", "attributes", "viewattributes"<br>
+Synonyms: showstats, stats, viewstats, abilities, viewabilities, showstatistics, statistics, viewstatistics, showattributes, attributes, viewattributes<br>
 Shows the character's list of abilities.
 
 `#removeability` `ability`<br>
-Synonyms: "removestat", "deletestat", "cancelstat", "deleteability", "cancelAbility", "removestatistic", "deletestatistic", "cancelstatistic", "removeattribute", "deleteattribute", "cancelattribute"<br>
+Synonyms: removestat, deletestat, cancelstat, deleteability, cancelAbility, removestatistic, deletestatistic, cancelstatistic, removeattribute, deleteattribute, cancelattribute<br>
 Removes the ability from the character's list of abilities.
 
 `#clearabilities`
-Synonyms: "clearstats", "clearstatistics", "clearattributes"<br>
+Synonyms: clearstats, clearstatistics, clearattributes<br>
 Removes all abilities from the character.
 
 `#setspellability` `ability`<br>
-Synonyms: "setspellstat", "setspellstatistic", "setspellcastingability", "changespellstat", "changespellstatistic", "changespellability", "changespellcastingability"<br>
+Synonyms: setspellstat, setspellstatistic, setspellcastingability, changespellstat, changespellstatistic, changespellability, changespellcastingability<br>
 Sets the ability that affects the modifier for #cast.
 
 `#setmeleeability` `ability`<br>
-Synonyms: "setmeleestat", "setmeleestatistic", "changemeleestat", "changemeleestatistic", "changemeleeability"<br>
+Synonyms: setmeleestat, setmeleestatistic, changemeleestat, changemeleestatistic, changemeleeability<br>
 Sets the character's ability modifier that affects melee attacks.
 
 `#setrangedability` `ability`<br>
-Synonyms: "setrangedstat", "setrangedstatistic", "changerangedstat", "changerangedstatistic", "changerangedability"<br>
+Synonyms: setrangedstat, setrangedstatistic, changerangedstat, changerangedstatistic, changerangedability<br>
 Sets the character's ability modifier that affects ranged attacks.
 
 
 # Skills
 `#setskill` `skill` `(ability)` `value`<br>
-Synonyms: "changeskill", "updateskill", "skill"<br>
+Synonyms: changeskill, updateskill, skill<br>
 Adds the skill to the character if necessary, and associates it with the specified ability and value. The ability is optional only if this is an existing skill. New skills need an ability specified.
 
 `#showskills`<br>
-Synonyms: "skills"<br>
+Synonyms: skills<br>
 Shows the character's list of skills
 
 `#removeskill`<br>
-Synonyms: "deleteskill", "cancelskill"<br>
+Synonyms: deleteskill, cancelskill<br>
 Removes the skill from the character's list of skills.
 
 `#clearskills`<br>
@@ -164,54 +164,54 @@ Removes all skills from the character.
 
 # Inventory
 `#take` `(quantity)` `item`<br>
-Synonyms: "steal", "get", "grab", "receive", "loot"<br>
+Synonyms: steal, get, grab, receive, loot<br>
 Adds the specified quantity of item to the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored.
 
 `#buy` `(buy_quantity)` `buy_item` `(sell_quantity)` `sell_item`<br>
-Synonyms: "purchase", "barter", "trade", "swap", "exchange"<br>
+Synonyms: purchase, barter, trade, swap, exchange<br>
 Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. Quotes are necessary for items with spaces. The words for, with, the, a, and an are ignored.
 
 `#sell` `(sell_quantity)` `sell_item` `(buy_quantity)` `buy_item`<br>
 Just like `#buy`, but with the parameters reversed. Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. The words for, with, the, a, and an are ignored.
 
 `#drop` `(quantity or all|every)` `item`<br>
-Synonyms: "remove", "discard", "leave", "dispose", "toss", "throw", "throwaway", "trash", "donate", "eat", "consume", "use", "drink", "pay"<br>
+Synonyms: remove, discard, leave, dispose, toss, throw, throwaway, trash, donate, eat, consume, use, drink, pay<br>
 Removes the specified quantity of item from the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored.
 
 `#give` `other_character` `(quantity or all|every)` `item`<br>
-Synonyms: "handover", "hand", "gift"<br>
+Synonyms: handover, hand, gift<br>
 Removes the quantity of item from the character's inventory and adds it to the other_character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored.
 
 `#inventory`<br>
-Synonyms: "inv", "backpack", "gear", "showinv", "showinventory", "viewinventory", "viewinv"<br>
+Synonyms: inv, backpack, gear, showinv, showinventory, viewinventory, viewinv<br>
 Shows the items in the inventory of the character.
 
 `#clearinventory`<br>
-Synonyms: "clearinv", "emptyinventory", "emptybackpack", "clearbackpack", "emptygear", "cleargear"<br>
+Synonyms: clearinv, emptyinventory, emptybackpack, clearbackpack, emptygear, cleargear<br>
 Removes all items from the character's inventory.
 
 
 # Spells
 `#learnspell` `spell`<br>
-Synonyms: "learnmagic", "learnincantation", "learnritual", "memorizespell", "memorizemagic", "memorizeincantation", "memorizeritual", "learnsspell", "learnsmagic", "learnsincantation", "learnsritual", "memorizesspell", "memorizesmagic", "memorizesincantation", "memorizesritual", "learn"<br>
+Synonyms: learnmagic, learnincantation, learnritual, memorizespell, memorizemagic, memorizeincantation, memorizeritual, learnsspell, learnsmagic, learnsincantation, learnsritual, memorizesspell, memorizesmagic, memorizesincantation, memorizesritual, learn<br>
 Adds the specified spell to the character's spellbook. Creates a story card if necessary.
 
 `#forgetSpell`<br>
-Synonyms: "forgetmagic", "forgetincantation", "forgetritual", "forgetsspell", "forgetsmagic", "forgetsincantation", "forgetsritual", "deletespell", "deletemagic", "deleteincantation", "deleteritual", "deletesspell", "deletesmagic", "deletesincantation", "deletesritual", "cancelspell", "cancelmagic", "cancelincantation", "cancelritual", "cancelsspell", "cancelsmagic", "cancelsincantation", "cancelsritual", "removespell", "removemagic", "removeincantation", "removeritual", "removesspell", "removesmagic", "removesincantation", "removesritual", "forget"<br>
+Synonyms: forgetmagic, forgetincantation, forgetritual, forgetsspell, forgetsmagic, forgetsincantation, forgetsritual, deletespell, deletemagic, deleteincantation, deleteritual, deletesspell, deletesmagic, deletesincantation, deletesritual, cancelspell, cancelmagic, cancelincantation, cancelritual, cancelsspell, cancelsmagic, cancelsincantation, cancelsritual, removespell, removemagic, removeincantation, removeritual, removesspell, removesmagic, removesincantation, removesritual, forget<br>
 Removes the specified spell from the character's spellbook
 
 `#clearspells`<br>
-Synonyms: "clearmagic", "clearincantations", "clearrituals", "forgetallspells", "forgetallmagic", "forgetallincantation", "forgetallritual"<br>
+Synonyms: clearmagic, clearincantations, clearrituals, forgetallspells, forgetallmagic, forgetallincantation, forgetallritual<br>
 Removes all spells from the character's spellbook.
 
 `#spellbook`<br>
-Synonyms: "spells", "listspells", "showspells", "spelllist", "spellcatalog", "spellinventory"<br>
+Synonyms: spells, listspells, showspells, spelllist, spellcatalog, spellinventory<br>
 Shows the list of spells that the character has learned.
 
 
 # Danger Zone
 `#reset`<br>
-Synonyms: "cleandata", "cleardata", "resetdata", "resetsettings", "clearsettings", "profile"<br>
+Synonyms: cleandata, cleardata, resetdata, resetsettings, clearsettings, profile<br>
 Removes all characters and changes all settings to their defaults. Use with caution!
 
 
