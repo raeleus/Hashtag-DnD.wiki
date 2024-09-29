@@ -15,7 +15,7 @@ Shows all the notes.
 
 `#note` `message`<br>
 Synonyms: takenote<br>
-Adds the specified message as a note.
+Adds the specified message as a note. Quotes are not necessary.
 
 `#clearnotes`<br>
 Removes all notes.
@@ -35,11 +35,11 @@ Shows the character's abilities, skills, spells, inventory, and everything else 
 
 `#setclass` `class`<br>
 Synonyms: class<br>
-Sets the class of the character for player reference.
+Sets the class of the character for player reference. Quotes are not necessary.
 
 `#setsummary` `summary`<br>
 Synonyms: summary<br>
-Sets the summary of the character for player reference.
+Sets the summary of the character for player reference. Quotes are not necessary.
 
 `#sethealth` `value`<br>
 Sets the character's health to specified value. It's capped at the character's max health.
@@ -99,20 +99,20 @@ Rolls a d20 and compares the result (modified by the character's ability/skill) 
 
 `#try` `(ability|skill)` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)` `task`<br>
 Synonyms: tryto, tries, triesto, attempt, attemptto, attemptsto, do<br>
-Attempts to do the task based on the character's ability/skill against the specified difficulty. The parameters can be listed in any order, except that the task needs to be last.
+Attempts to do the task based on the character's ability/skill against the specified difficulty. The parameters can be listed in any order, except that the task needs to be last. Quotes are not necessary.
 
 `#attack` `(ranged)` `(advantage|disadvantage)` `(ac or effortless|easy|medium|hard|impossible)` `target`<br>
 Synonyms: strike, ambush, assault, fireat, fireon<br>
-Attacks the specified target with a melee (the default) or ranged attack. The roll is compared against the specified AC which will determine if the attack succeeds or misses. The parameters can be listed in any order, except the target must be listed last.
+Attacks the specified target with a melee (the default) or ranged attack. The roll is compared against the specified AC which will determine if the attack succeeds or misses. The parameters can be listed in any order, except the target must be listed last. Quotes are not necessary.
 
 `#cast` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)` `spell` `(target)`<br>
 Synonyms: castspell, castmagic, castincantation, castritual, castsspell, castsmagic, castsincantation, castsritual<br>
-Character will cast the indicated spell if the spell is in their spellbook. It will be a targeted spell if a target is indicated. The roll is modified by the spell casting ability of the character. You may type a phrase without quotes for spell such as "cast fire bolt at the giant chicken". The parameters can be listed in any order, except the target must be listed last.
+Character will cast the indicated spell if the spell is in their spellbook. It will be a targeted spell if a target is indicated. The roll is modified by the spell casting ability of the character. You may type a phrase without quotes for spell such as "cast fire bolt at the giant chicken". The parameters can be listed in any order, except the target must be listed last. Quotes are not necessary.
 
 # Abilities
 `#setability` `ability` `value`<br>
 Synonyms: setstat, setstatistic, setattribute, changestat, changestatistic, changeattribute, changeability, updatestat, updatestatistic, updateattribute, updateability, stat, attribute, ability<br>
-Adds the ability to the character if necessary and sets it to the specified value. The parameters can be listed in any order.
+Adds the ability to the character if necessary and sets it to the specified value. Quotes are required for abilities with spaces.
 
 `#showabilities`<br>
 Synonyms: showstats, stats, viewstats, abilities, viewabilities, showstatistics, statistics, viewstatistics, showattributes, attributes, viewattributes<br>
@@ -120,7 +120,7 @@ Shows the character's list of abilities.
 
 `#removeability` `ability`<br>
 Synonyms: removestat, deletestat, cancelstat, deleteability, cancelAbility, removestatistic, deletestatistic, cancelstatistic, removeattribute, deleteattribute, cancelattribute<br>
-Removes the ability from the character's list of abilities.
+Removes the ability from the character's list of abilities. Quotes are not necessary.
 
 `#clearabilities`
 Synonyms: clearstats, clearstatistics, clearattributes<br>
@@ -128,21 +128,21 @@ Removes all abilities from the character.
 
 `#setspellability` `ability`<br>
 Synonyms: setspellstat, setspellstatistic, setspellcastingability, changespellstat, changespellstatistic, changespellability, changespellcastingability<br>
-Sets the ability that affects the modifier for #cast.
+Sets the ability that affects the modifier for #cast. Quotes are not necessary.
 
 `#setmeleeability` `ability`<br>
 Synonyms: setmeleestat, setmeleestatistic, changemeleestat, changemeleestatistic, changemeleeability<br>
-Sets the character's ability modifier that affects melee attacks.
+Sets the character's ability modifier that affects melee attacks. Quotes are not necessary.
 
 `#setrangedability` `ability`<br>
 Synonyms: setrangedstat, setrangedstatistic, changerangedstat, changerangedstatistic, changerangedability<br>
-Sets the character's ability modifier that affects ranged attacks.
+Sets the character's ability modifier that affects ranged attacks. Quotes are not necessary.
 
 
 # Skills
 `#setskill` `skill` `(ability)` `value`<br>
 Synonyms: changeskill, updateskill, skill<br>
-Adds the skill to the character if necessary, and associates it with the specified ability and value. The ability is optional only if this is an existing skill. New skills need an ability specified. The parameters can be listed in any order.
+Adds the skill to the character if necessary, and associates it with the specified ability and value. The ability is optional only if this is an existing skill. New skills need an ability specified. The parameters can be listed in any order. Quotes are not necessary.
 
 `#showskills`<br>
 Synonyms: skills<br>
@@ -158,22 +158,22 @@ Removes all skills from the character.
 # Inventory
 `#take` `(quantity)` `item`<br>
 Synonyms: steal, get, grab, receive, loot<br>
-Adds the specified quantity of item to the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored.
+Adds the specified quantity of item to the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary.
 
 `#buy` `(buy_quantity)` `buy_item` `(sell_quantity)` `sell_item`<br>
 Synonyms: purchase, barter, trade, swap, exchange<br>
-Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. Quotes are necessary for items with spaces. The words for, with, the, a, and an are ignored.
+Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. Quotes are necessary for items with spaces. The words for, with, the, a, and an are ignored. Quotes are necessary for items with spaces in the name.
 
 `#sell` `(sell_quantity)` `sell_item` `(buy_quantity)` `buy_item`<br>
-Just like `#buy`, but with the parameters reversed. Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. The words for, with, the, a, and an are ignored.
+Just like `#buy`, but with the parameters reversed. Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. The words for, with, the, a, and an are ignored. Quotes are necessary for items with spaces in the name.
 
 `#drop` `(quantity or all|every)` `item`<br>
 Synonyms: remove, discard, leave, dispose, toss, throw, throwaway, trash, donate, eat, consume, use, drink, pay<br>
-Removes the specified quantity of item from the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored.
+Removes the specified quantity of item from the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary.
 
 `#give` `other_character` `(quantity or all|every)` `item`<br>
 Synonyms: handover, hand, gift<br>
-Removes the quantity of item from the character's inventory and adds it to the other_character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored.
+Removes the quantity of item from the character's inventory and adds it to the other_character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary.
 
 `#inventory`<br>
 Synonyms: inv, backpack, gear, showinv, showinventory, viewinventory, viewinv<br>
@@ -187,11 +187,11 @@ Removes all items from the character's inventory.
 # Spells
 `#learnspell` `spell`<br>
 Synonyms: learnmagic, learnincantation, learnritual, memorizespell, memorizemagic, memorizeincantation, memorizeritual, learnsspell, learnsmagic, learnsincantation, learnsritual, memorizesspell, memorizesmagic, memorizesincantation, memorizesritual, learn<br>
-Adds the specified spell to the character's spellbook. Creates a story card if necessary.
+Adds the specified spell to the character's spellbook. Creates a story card if necessary. Quotes are not necessary.
 
 `#forgetSpell` `spell`<br>
 Synonyms: forgetmagic, forgetincantation, forgetritual, forgetsspell, forgetsmagic, forgetsincantation, forgetsritual, deletespell, deletemagic, deleteincantation, deleteritual, deletesspell, deletesmagic, deletesincantation, deletesritual, cancelspell, cancelmagic, cancelincantation, cancelritual, cancelsspell, cancelsmagic, cancelsincantation, cancelsritual, removespell, removemagic, removeincantation, removeritual, removesspell, removesmagic, removesincantation, removesritual, forget<br>
-Removes the specified spell from the character's spellbook
+Removes the specified spell from the character's spellbook. Quotes are not necessary.
 
 `#clearspells`<br>
 Synonyms: clearmagic, clearincantations, clearrituals, forgetallspells, forgetallmagic, forgetallincantation, forgetallritual<br>
@@ -201,12 +201,10 @@ Removes all spells from the character's spellbook.
 Synonyms: spells, listspells, showspells, spelllist, spellcatalog, spellinventory<br>
 Shows the list of spells that the character has learned.
 
-
 # Danger Zone
 `#reset`<br>
 Synonyms: cleandata, cleardata, resetdata, resetsettings, clearsettings, profile<br>
 Removes all characters and changes all settings to their defaults. Use with caution!
-
 
 # Other
 `#help`<br>
