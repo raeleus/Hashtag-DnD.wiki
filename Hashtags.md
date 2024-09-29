@@ -85,11 +85,11 @@ Increases the character's experience by the exact amount needed to reach the nex
 
 `#setdefaultdifficulty` `(difficulty_class or effortless|easy|medium|hard|impossible)`<br>
 Synonyms: defaultdifficulty, setdefaultdc, defaultdc, setdefaultac, defaultac, setdifficulty, difficulty, dc<br>
-Sets the default difficulty for `#check`, `#try`, `#attack`, and `#cast` when a difficulty is not specified. The normal default is 10 (easy)
+Sets the default difficulty for `#check`, `#try`, `#attack`, and `#cast` when a difficulty is not specified. The normal default is 10 (easy). If you do not pass any parameters, the default will be set to 10 (easy).
 
 `#showdefaultdifficulty`<br>
 Synonyms: defaultdifficulty, setdefaultdc, defaultdc, setdefaultac, defaultac, setdifficulty, difficulty, dc<br>
-Shows the default difficulty for `#check`, `#try`, `#attack`, and `#cast` when a difficulty is not specified. The normal default is 10 (easy)
+Shows the default difficulty for `#check`, `#try`, `#attack`, and `#cast` when a difficulty is not specified. The normal default is 10 (easy).
 
 `#showcharacters`<br>
 Synonyms: showparty, showteam, characters, party, team<br>
