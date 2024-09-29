@@ -174,8 +174,8 @@ Removes the specified quantity of item from the character's inventory. If a quan
 Synonyms: handover, hand, gift<br>
 Removes the quantity of item from the character's inventory and adds it to the other_character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary.
 
-`#renameitem` `original_name` `new_name`
-Synonyms: renameobject, renamegear, renameequipment
+`#renameitem` `original_name` `new_name`<br>
+Synonyms: renameobject, renamegear, renameequipment<br>
 Renames the item indicated by original_name to the new_name. The quantity remains the same.
 
 `#inventory`<br>
