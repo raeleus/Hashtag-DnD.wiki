@@ -138,7 +138,6 @@ Sets the character's ability modifier that affects melee attacks. Quotes are not
 Synonyms: setrangedstat, setrangedstatistic, changerangedstat, changerangedstatistic, changerangedability<br>
 Sets the character's ability modifier that affects ranged attacks. Quotes are not necessary.
 
-
 # Skills
 `#setskill` `skill` `(ability)` `value`<br>
 Synonyms: changeskill, updateskill, skill<br>
@@ -175,6 +174,9 @@ Removes the specified quantity of item from the character's inventory. If a quan
 Synonyms: handover, hand, gift<br>
 Removes the quantity of item from the character's inventory and adds it to the other_character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary.
 
+`#renameitem` `original_name` `new_name`
+Synonyms: renameobject, renamegear, renameequipment
+
 `#inventory`<br>
 Synonyms: inv, backpack, gear, showinv, showinventory, viewinventory, viewinv<br>
 Shows the items in the inventory of the character.
@@ -182,7 +184,6 @@ Shows the items in the inventory of the character.
 `#clearinventory`<br>
 Synonyms: clearinv, emptyinventory, emptybackpack, clearbackpack, emptygear, cleargear<br>
 Removes all items from the character's inventory.
-
 
 # Spells
 `#learnspell` `spell`<br>
