@@ -211,6 +211,11 @@ Removes all spells from the character's spellbook.
 Synonyms: spells, listspells, showspells, spelllist, spellcatalog, spellinventory<br>
 Shows the list of spells that the character has learned.
 
+# Locations
+`#createlocation` `(x)` `(y)` `location_name`
+Synonyms: makelocation, generatelocation, createplace, makeplace, generateplace, createtown, maketown, generatetown, createvillage, makevillage, generatevillage, createcity, makecity, generatecity
+Creates a location at the given coordinates. If the coordinates are not provided, they are assumed to be (0,0). Quotes are not necessary.
+
 # Danger Zone
 `#reset`<br>
 Synonyms: cleandata, cleardata, resetdata, resetsettings, clearsettings, profile<br>
