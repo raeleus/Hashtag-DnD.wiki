@@ -180,7 +180,7 @@ Removes the specified quantity of item from the character's inventory. If a quan
 
 `#give` `other_character` `(quantity or all|every)` `item`<br>
 Synonyms: handover, hand, gift<br>
-Removes the quantity of item from the character's inventory and adds it to the other_character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary.
+Removes the quantity of item from the character's inventory and adds it to the other_character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary for the item.
 
 `#renameitem` `original_name` `new_name`<br>
 Synonyms: renameobject, renamegear, renameequipment<br>
