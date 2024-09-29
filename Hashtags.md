@@ -149,7 +149,7 @@ Sets the character's ability modifier that affects ranged attacks. Quotes are no
 # Skills
 `#setskill` `skill` `(ability)` `value`<br>
 Synonyms: changeskill, updateskill, skill<br>
-Adds the skill to the character if necessary, and associates it with the specified ability and value. The ability is optional only if this is an existing skill. New skills need an ability specified. The parameters can be listed in any order. Quotes are not necessary.
+Adds the skill to the character if necessary, and associates it with the specified ability and value. The ability is optional only if this is an existing skill. New skills need an ability specified.
 
 `#showskills`<br>
 Synonyms: skills<br>
