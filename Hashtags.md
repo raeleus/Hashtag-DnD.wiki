@@ -94,7 +94,7 @@ Removes the character that has the indicated name.
 # Character Checks
 
 `#check` `(ability|skill)` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)`<br>
-Synonyms: checkstat, checkstatistic, checkattribute, checkability, checkskill<br>
+Synonyms: checkstat, checkstatistic, checkattribute, checkability, checkskill, skillcheck, abilitycheck<br>
 Rolls a d20 and compares the result (modified by the character's ability/skill) to the specified difficulty. The parameters can be listed in any order.
 
 `#try` `(ability|skill)` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)` `task`<br>
