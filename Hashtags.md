@@ -3,23 +3,19 @@ The following are the hashtags that players are allowed to use. Parameters liste
 # Basic Hashtags
 
 `#roll` `(advantage|disadvantage)` `(dice_value)`<br>
-Rolls a die/dice and shows the result. dice_value can be in the following formats 5d20 or d20 or 20
-
+Rolls a die/dice and shows the result. dice_value can be in the following formats 5d20 or d20 or 20. The parameters can be listed in any order.
 
 `#generatename` `(male|female)` `(fantasy|modern|scifi|nordic)`<br>
 Synonyms: name, randomname, makename, createname<br>
-Retrieves a random name from a list of names in the specified gender and genre
-
+Retrieves a random name from a list of names in the specified gender and genre. The parameters can be listed in any order.
 
 `#shownotes`<br>
 Synonyms: notes, viewnotes<br>
 Shows all the notes.
 
-
 `#note` `message`<br>
 Synonyms: takenote<br>
 Adds the specified message as a note.
-
 
 `#clearnotes`<br>
 Removes all notes.
@@ -27,7 +23,6 @@ Removes all notes.
 `#removenote` `value`<br>
 Synonyms: erasenote, deletenote, cancelnote<br>
 Removes the specified note as indicated by the number listed in #shownotes.
-
 
 # Characters
 `#setup`<br>
@@ -38,11 +33,11 @@ Launches the create character setup.
 Synonyms: biography, summary, character, charactersheet, statsheet<br>
 Shows the character's abilities, skills, spells, inventory, and everything else about this character.
 
-`#setclass`<br>
+`#setclass` `class`<br>
 Synonyms: class<br>
 Sets the class of the character for player reference.
 
-`#setsummary`<br>
+`#setsummary` `summary`<br>
 Synonyms: summary<br>
 Sets the summary of the character for player reference.
 
@@ -96,30 +91,28 @@ Lists all current characters and their classes/summaries.
 Synonyms: deletecharacter, erasecharacter<br>
 Removes the character that has the indicated name.
 
-
 # Character Checks
 
 `#check` `(ability|skill)` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)`<br>
 Synonyms: checkstat, checkstatistic, checkattribute, checkability, checkskill<br>
-Rolls a d20 and compares the result (modified by the character's ability/skill) to the specified difficulty
+Rolls a d20 and compares the result (modified by the character's ability/skill) to the specified difficulty. The parameters can be listed in any order.
 
 `#try` `(ability|skill)` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)` `task`<br>
 Synonyms: tryto, tries, triesto, attempt, attemptto, attemptsto, do<br>
-Attempts to do the task based on the character's ability/skill against the specified difficulty.
+Attempts to do the task based on the character's ability/skill against the specified difficulty. The parameters can be listed in any order, except that the task needs to be last.
 
 `#attack` `(ranged)` `(advantage|disadvantage)` `(ac or effortless|easy|medium|hard|impossible)` `target`<br>
 Synonyms: strike, ambush, assault, fireat, fireon<br>
-Attacks the specified target with a melee (the default) or ranged attack. The roll is compared against the specified AC which will determine if the attack succeeds or misses.
+Attacks the specified target with a melee (the default) or ranged attack. The roll is compared against the specified AC which will determine if the attack succeeds or misses. The parameters can be listed in any order, except the target must be listed last.
 
 `#cast` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)` `spell` `(target)`<br>
 Synonyms: castspell, castmagic, castincantation, castritual, castsspell, castsmagic, castsincantation, castsritual<br>
-Character will cast the indicated spell if the spell is in their spellbook. It will be a targeted spell if a target is indicated. The roll is modified by the spell casting ability of the character. You may type a phrase without quotes for spell such as "cast fire bolt at the giant chicken"
-
+Character will cast the indicated spell if the spell is in their spellbook. It will be a targeted spell if a target is indicated. The roll is modified by the spell casting ability of the character. You may type a phrase without quotes for spell such as "cast fire bolt at the giant chicken". The parameters can be listed in any order, except the target must be listed last.
 
 # Abilities
 `#setability` `ability` `value`<br>
 Synonyms: setstat, setstatistic, setattribute, changestat, changestatistic, changeattribute, changeability, updatestat, updatestatistic, updateattribute, updateability, stat, attribute, ability<br>
-Adds the ability to the character if necessary and sets it to the specified value.
+Adds the ability to the character if necessary and sets it to the specified value. The parameters can be listed in any order.
 
 `#showabilities`<br>
 Synonyms: showstats, stats, viewstats, abilities, viewabilities, showstatistics, statistics, viewstatistics, showattributes, attributes, viewattributes<br>
@@ -149,7 +142,7 @@ Sets the character's ability modifier that affects ranged attacks.
 # Skills
 `#setskill` `skill` `(ability)` `value`<br>
 Synonyms: changeskill, updateskill, skill<br>
-Adds the skill to the character if necessary, and associates it with the specified ability and value. The ability is optional only if this is an existing skill. New skills need an ability specified.
+Adds the skill to the character if necessary, and associates it with the specified ability and value. The ability is optional only if this is an existing skill. New skills need an ability specified. The parameters can be listed in any order.
 
 `#showskills`<br>
 Synonyms: skills<br>
@@ -196,7 +189,7 @@ Removes all items from the character's inventory.
 Synonyms: learnmagic, learnincantation, learnritual, memorizespell, memorizemagic, memorizeincantation, memorizeritual, learnsspell, learnsmagic, learnsincantation, learnsritual, memorizesspell, memorizesmagic, memorizesincantation, memorizesritual, learn<br>
 Adds the specified spell to the character's spellbook. Creates a story card if necessary.
 
-`#forgetSpell`<br>
+`#forgetSpell` `spell`<br>
 Synonyms: forgetmagic, forgetincantation, forgetritual, forgetsspell, forgetsmagic, forgetsincantation, forgetsritual, deletespell, deletemagic, deleteincantation, deleteritual, deletesspell, deletesmagic, deletesincantation, deletesritual, cancelspell, cancelmagic, cancelincantation, cancelritual, cancelsspell, cancelsmagic, cancelsincantation, cancelsritual, removespell, removemagic, removeincantation, removeritual, removesspell, removesmagic, removesincantation, removesritual, forget<br>
 Removes the specified spell from the character's spellbook
 
