@@ -38,7 +38,7 @@ Synonyms: renameperson
 Renames the character to the new name. All abilities, skills, inventory, etc. will remain the same. Quotes are not necessary.
 
 `#clonecharacter` `new_name`
-Synonyms: cloneperson, copycharacter, copyperson, duplicatecharacter, duplicateperson, dupecharacter, dupeperson
+Synonyms: clone, cloneperson, copycharacter, copyperson, duplicatecharacter, duplicateperson, dupecharacter, dupeperson
 Copies the abilities, skills, inventory, etc. of the current character to a new character with the name new_name. Quotes are not necessary.
 
 `#setclass` `class`<br>
