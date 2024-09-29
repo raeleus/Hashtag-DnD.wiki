@@ -33,6 +33,10 @@ Launches the create character setup.
 Synonyms: biography, summary, character, charactersheet, statsheet<br>
 Shows the character's abilities, skills, spells, inventory, and everything else about this character.
 
+`#renamecharacter` `new_name`<br>
+Synonyms: renameperson
+Renames the character to the new name. All abilities, skills, inventory, etc. will remain the same. Quotes are not necessary.
+
 `#setclass` `class`<br>
 Synonyms: class<br>
 Sets the class of the character for player reference. Quotes are not necessary.
