@@ -22,6 +22,13 @@ Let's go to the library:<br>
 `#goto Library`<br>
 We can just go directly there because it's a named location.
 
+After reading some ancient texts, you learn that there is an undiscovered temple very far away.
+`#createlocation far Ancient Temple`
+It was created at (36,-54). The first value is the x-coordinate and the second is the y-coordinate. A negative number indicates that it's somewhere up north.
+
+You say "I decree that we shall plunder this temple!" You realize that it will take some time to travel that far, however. It's <br>
+`#gonorth`
+
 # Additional Thoughts
 
 make an image yourself
