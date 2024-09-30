@@ -22,12 +22,17 @@ Let's go to the library:<br>
 `#goto Library`<br>
 We can just go directly there because it's a named location.
 
-After reading some ancient texts, you learn that there is an undiscovered temple very far away.
-`#createlocation far Ancient Temple`
-It was created at (36,-54). The first value is the x-coordinate and the second is the y-coordinate. A negative number indicates that it's somewhere up north.
+After reading some ancient texts, you learn that there is an undiscovered temple very far away:<br>
+`#createlocation far Ancient Temple`<br>
+It was created at (36,54). The first value is the x-coordinate and the second is the y-coordinate. A positive number indicates that it's somewhere down south.
 
-You say "I decree that we shall plunder this temple!" You realize that it will take some time to travel that far, however. It's <br>
-`#gonorth`
+No self respecting adventurer travels south. Let's revise history and change its location:<br>
+`#createlocation 36 -54 Ancient Temple`
+
+You say "I decree that we shall plunder this temple!" You realize that it will take some time to travel that far, however. Travel a ways, then make camp:<br>
+`#gonorth 10`
+
+
 
 # Additional Thoughts
 
