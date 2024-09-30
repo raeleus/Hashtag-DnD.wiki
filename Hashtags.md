@@ -213,7 +213,7 @@ Shows the list of spells that the character has learned.
 
 # Locations
 `#createlocation` `(x)` `(y)` `location_name`<br>
-Synonyms: makelocation, generatelocation, createplace, makeplace, generateplace, createtown, maketown, generatetown, createvillage, makevillage, generatevillage, createcity, makecity, generatecity, updatelocation, updateplace, updatetown, updatevillage, updatecity<br>
+Synonyms: makelocation, generatelocation, addlocation, createplace, makeplace, generateplace, addplace, createtown, maketown, generatetown, addtown, createvillage, makevillage, generatevillage, addvillage, createcity, makecity, generatecity, addcity, updatelocation, updateplace, updatetown, updatevillage, updatecity<br>
 Creates a location at the given coordinates. If the coordinates are not provided, they are randomized within a range of 10 units from the player's current location. Multiple locations may exist at the same coordinates. A story card is created for the location. Quotes are not necessary.
 
 `#goto` `(x)` `(y)` or `(location_name)`<br>
