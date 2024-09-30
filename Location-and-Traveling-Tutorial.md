@@ -36,7 +36,7 @@ Using an existing name changes the coordinates. No duplicates are allowed.
 
 You realize that it will take some time to travel that far, however. Travel a ways, then make camp:<br>
 `#gonorth 10`<br>
-Use this as an opportunity to explore or run into trouble with bandits. Don't cheat yourself by instantly arriving everywhere.
+You can travel like this in any cardinal direction. Use this as an opportunity to explore or run into trouble with bandits. Don't cheat yourself by instantly arriving everywhere.
 
 If we push the horses, we can go just a little bit more:<br>
 `#gonorth`<br>
@@ -45,12 +45,23 @@ You move north by 1 unit. But at what cost? Roll for possible hazards to make it
 After traveling for several days, you've finally made it.<br>
 `#goto Ancient Temple`
 
+You discover that there is a labyrinth beneath the temple.<br>
+`#createlocation here Labyrinth`
+You can have multiple locations at the same coordinates.
+
 You've defeated the temple and revealed all its secrets. It turns out it was just a tourist trap and it must be destroyed.<br>
 `#removelocation Ancient Temple`
 
 The temple crumbles by your mighty hand. Harnessing the last of its ancient power, you teleport to safety. Where should you go?<br>
 `#showlocations`<br>
 `#teleport Eldrid's haven`
+
+You realize that you forgot to destroy the labyrinth. With a snap of your fingers and a reference to the locations listed above, you wish it out of existence:<br>
+`#removelocation 4`
+
+Your magic surpasses your control. Grasp exceeds grasp! You've destroyed everything!<br>
+`#clearlocations`
+Your mad pursuit of power was a folly. Will you find the courage to start over again?
 
 # Additional Thoughts
 
