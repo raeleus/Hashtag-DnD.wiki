@@ -3,7 +3,7 @@ This tutorial will teach you how to take full advantage of locations and travell
 
 # The Scenario
 The party starts at the origin (0,0):<br>
-`#getlocation`
+`#getlocation`<br>
 This reveals the current coordinates of the party. It would also show the name of the location if it has one.
 
 This is the party's home base, Eldrid's Haven:<br>
@@ -14,11 +14,11 @@ You need to stop by the armory. But where is it?<br>
 This creates the armory in a random location close by (within 10 units of where the party is). In this case, it's at (5,3).
 
 Next door to the armory is the library. How convenient!<br>
-`#createlocation 4 3 Library`
+`#createlocation 4 3 Library`<br>
 This places the library one unit left of the armory.
 
 You want to see what locations are close by checking the map:<br>
-`#map`
+`#map`<br>
 The first letter of each location name is used to represent itself on the map.
 
 Let's go to the library:<br>
@@ -30,25 +30,25 @@ After reading some ancient texts, you learn that there is an undiscovered temple
 It was created at (36,54). The first value is the x-coordinate and the second is the y-coordinate. A positive number indicates that it's somewhere down south.
 
 No self respecting adventurer travels south. Let's revise history and change its location:<br>
-`#createlocation 36 -54 Ancient Temple`
+`#createlocation 36 -54 Ancient Temple`<br>
 Using an existing name changes the coordinates. No duplicates are allowed.
 
 You realize that it will take some time to travel that far, however. Travel a ways, then make camp:<br>
-`#gonorth 10`
+`#gonorth 10`<br>
 Use this as an opportunity to explore or run into trouble with bandits. Don't cheat yourself by instantly arriving everywhere.
 
 If we push the horses, we can go just a little bit more:<br>
 `#gonorth`<br>
 You move north by 1 unit. But at what cost? Roll for possible hazards to make it interesting.
 
-After traveling for several days, you've finally made it.
+After traveling for several days, you've finally made it.<br>
 `#goto Ancient Temple`
 
-You've defeated the temple and revealed all its secrets. It turns out it was just a tourist trap and it must be destroyed.
+You've defeated the temple and revealed all its secrets. It turns out it was just a tourist trap and it must be destroyed.<br>
 `#removelocation Ancient Temple`
 
-The temple crumbles by your mighty hand. Harnessing the last of its ancient power, you teleport to safety. Where should you go?
-`#showlocations`
+The temple crumbles by your mighty hand. Harnessing the last of its ancient power, you teleport to safety. Where should you go?<br>
+`#showlocations`<br>
 `#teleport Eldrid's haven`
 
 # Additional Thoughts
