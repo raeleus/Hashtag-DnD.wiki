@@ -233,7 +233,7 @@ These hashtags do not require a character to be specified. It is assumed the ent
 
 `#createlocation` [`(x)` `(y)` or `(here|far)` or `(distance)`] `location_name`<br>
 Synonyms: makelocation, generatelocation, addlocation, setlocation, createplace, makeplace, generateplace, addplace, setplace, createtown, maketown, generatetown, addtown, settown, createvillage, makevillage, generatevillage, addvillage, setvillage, createcity, makecity, generatecity, addcity, setcity, updatelocation, updateplace, updatetown, updatevillage, updatecity<br>
-Creates a location at the given coordinates. The coordinates must be integers. If the coordinates are not provided, they are randomized within a range of 10 units from the player's current location. You can also use \"here\" to indicate that the location is at party's coordinates. \"far\" indicates that the coordinates will be randomly generated 50-100 units away. You may also just specify a distance. Multiple locations may exist at the same coordinates. A story card is created for the location. Quotes are not necessary.
+Creates a location at the given coordinates. The coordinates must be integers. If the coordinates are not provided, they are randomized within a range of 10 units from the party's current location. You can also use \"here\" to indicate that the location is at party's coordinates. \"far\" indicates that the coordinates will be randomly generated 50-100 units away. You may also just specify a distance. Multiple locations may exist at the same coordinates. A story card is created for the location. Quotes are not necessary.
 
 `#goto` `(x)` `(y)` or `(location_name)`<br>
 Synonyms: gotolocation, golocation, movetolocation, traveltolocation, travellocation, gotoplace, goplace, movetoplace, traveltoplace, travelplace, gototown, gotown, movetotown, traveltotown, traveltown, gotovillage, govillage, movetovillage, traveltovillage, travelvillage, gotocity, gocity, movetocity, traveltocity, travelcity, go, moveto, move, travelto, travel<br>
@@ -257,11 +257,11 @@ The party travels west the given distance (an integer). If distance is not speci
 
 `#getlocation`<br>
 Synonyms: location, getcoordinates, coordinates, getcoords, coords, showlocation<br>
-Returns the coordinates that the player's party is at. It will also list a location if a location was specified when using #goto.
+Returns the coordinates that the party is at. It will also list a location if a location was specified when using #goto.
 
 `#showlocations`<br>
 Synonyms: showplaces, showtowns, showvillages, showcities, locations, places, towns, villages, cities<br>
-Shows a list of all discovered locations with their coordinates and their distance from the player's current location.
+Shows a list of all discovered locations with their coordinates and their distance from the party's current location.
 
 `#removelocation` `location_name` or `location_number`<br>
 Synonyms: deletelocation, eraselocation, removeplace, deleteplace, eraseplace, removetown, deletetown, erasetown, removevillage, deletevillage, erasevillage, removecity, deletecity, erasecity<br>
@@ -273,7 +273,7 @@ Deletes all discovered locations.
 
 `#map`<br>
 Synonyms: showmap<br>
-Generates an 11x11 ASCII map of the surrounding locations centered at the player location.
+Generates an 11x11 ASCII map of the surrounding locations centered at the party location. The @ symbol is the party location.
 
 # Danger Zone
 
