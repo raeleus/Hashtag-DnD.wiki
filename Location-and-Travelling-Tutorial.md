@@ -2,8 +2,9 @@
 This tutorial will teach you how to take full advantage of locations and travelling in Hashtag DnD!
 
 # The Scenario
-Move the party to the coordinates (0,0):<br>
-`#goto 0 0`
+The party starts at the origin (0,0):<br>
+`#getlocation`
+This reveals the current coordinates of the party. It would also show the name of the location if it has one.
 
 This is the party's home base, Eldrid's Haven:<br>
 `#createlocation here Eldrid's Haven`
@@ -14,9 +15,11 @@ This creates the armory in a random location close by (within 10 units of where 
 
 Next door to the armory is the library. How convenient!<br>
 `#createlocation 4 3 Library`
+This places the library one unit left of the armory.
 
-Let's see what locations are visible in the map:<br>
+You want to see what locations are close by checking the map:<br>
 `#map`
+The first letter of each location name is used to represent itself on the map.
 
 Let's go to the library:<br>
 `#goto Library`<br>
@@ -28,18 +31,25 @@ It was created at (36,54). The first value is the x-coordinate and the second is
 
 No self respecting adventurer travels south. Let's revise history and change its location:<br>
 `#createlocation 36 -54 Ancient Temple`
+Using an existing name changes the coordinates. No duplicates are allowed.
 
-You say "I decree that we shall plunder this temple!" You realize that it will take some time to travel that far, however. Travel a ways, then make camp:<br>
+You realize that it will take some time to travel that far, however. Travel a ways, then make camp:<br>
 `#gonorth 10`
+Use this as an opportunity to explore or run into trouble with bandits. Don't cheat yourself by instantly arriving everywhere.
 
 If we push the horses, we can go just a little bit more:<br>
 `#gonorth`<br>
-You move north by 1 unit.
+You move north by 1 unit. But at what cost? Roll for possible hazards to make it interesting.
 
 After traveling for several days, you've finally made it.
 `#goto Ancient Temple`
 
+You've defeated the temple and revealed all its secrets. It turns out it was just a tourist trap and it must be destroyed.
+`#removelocation Ancient Temple`
 
+The temple crumbles by your mighty hand. Harnessing the last of its ancient power, you teleport to safety. Where should you go?
+`#showlocations`
+`#teleport Eldrid's haven`
 
 # Additional Thoughts
 
