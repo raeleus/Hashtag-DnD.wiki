@@ -231,9 +231,9 @@ Shows the list of spells that the character has learned.
 
 These hashtags do not require a character to be specified. It is assumed the entire party is moved from one location to the other.
 
-`#createlocation` `(x)` `(y)` `location_name`<br>
+`#createlocation` [`(x)` `(y)` or `(here|far)` or `(distance)`] `location_name`<br>
 Synonyms: makelocation, generatelocation, addlocation, setlocation, createplace, makeplace, generateplace, addplace, setplace, createtown, maketown, generatetown, addtown, settown, createvillage, makevillage, generatevillage, addvillage, setvillage, createcity, makecity, generatecity, addcity, setcity, updatelocation, updateplace, updatetown, updatevillage, updatecity<br>
-Creates a location at the given coordinates. The coordinates must be integers. If the coordinates are not provided, they are randomized within a range of 10 units from the player's current location. Multiple locations may exist at the same coordinates. A story card is created for the location. Quotes are not necessary.
+Creates a location at the given coordinates. The coordinates must be integers. If the coordinates are not provided, they are randomized within a range of 10 units from the player's current location. You can also use \"here\" to indicate that the location is at party's coordinates. \"far\" indicates that the coordinates will be randomly generated 50-100 units away. You may also just specify a distance. Multiple locations may exist at the same coordinates. A story card is created for the location. Quotes are not necessary.
 
 `#goto` `(x)` `(y)` or `(location_name)`<br>
 Synonyms: gotolocation, golocation, movetolocation, traveltolocation, travellocation, gotoplace, goplace, movetoplace, traveltoplace, travelplace, gototown, gotown, movetotown, traveltotown, traveltown, gotovillage, govillage, movetovillage, traveltovillage, travelvillage, gotocity, gocity, movetocity, traveltocity, travelcity, go, moveto, move, travelto, travel<br>
