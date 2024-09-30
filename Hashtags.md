@@ -2,6 +2,8 @@ The following are the hashtags that players are allowed to use. Parameters liste
 
 # Basic Hashtags
 
+These hashtags do not require a character to be specified.
+
 `#roll` `(advantage|disadvantage)` `(dice_value)`<br>
 Rolls a die/dice and shows the result. dice_value can be in the following formats 5d20 or d20 or 20. The parameters can be listed in any order.
 
@@ -25,6 +27,9 @@ Synonyms: erasenote, deletenote, cancelnote<br>
 Removes the specified note as indicated by the number listed in `#shownotes`.  To delete multiple notes, type the numbers with spaces or commas between them. This is safer than calling `#removenote` multiple times because the numbers shift as notes are deleted.
 
 # Characters
+
+These hashtags require a character to be specified.
+
 `#setup`<br>
 Synonyms: create, generate, start, begin, party, member, new<br>
 Launches the create character setup.
@@ -101,6 +106,8 @@ Removes the character that has the indicated name.
 
 # Character Checks
 
+These hashtags require a character to be specified.
+
 `#check` `(ability|skill)` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)`<br>
 Synonyms: checkstat, checkstatistic, checkattribute, checkability, checkskill, skillcheck, abilitycheck<br>
 Rolls a d20 and compares the result (modified by the character's ability/skill) to the specified difficulty. The parameters can be listed in any order.
@@ -118,6 +125,9 @@ Synonyms: castspell, castmagic, castincantation, castritual, castsspell, castsma
 Character will cast the indicated spell if the spell is in their spellbook. It will be a targeted spell if a target is indicated. The roll is modified by the spell casting ability of the character. You may type a phrase without quotes for spell such as "cast fire bolt at the giant chicken". The parameters can be listed in any order, except the target must be listed last. Quotes are not necessary.
 
 # Abilities
+
+These hashtags require a character to be specified.
+
 `#setability` `ability` `value`<br>
 Synonyms: setstat, setstatistic, setattribute, changestat, changestatistic, changeattribute, changeability, updatestat, updatestatistic, updateattribute, updateability, stat, attribute, ability<br>
 Adds the ability to the character if necessary and sets it to the specified value. Quotes are required for abilities with spaces.
@@ -163,6 +173,9 @@ Removes the skill from the character's list of skills.
 Removes all skills from the character.
 
 # Inventory
+
+These hashtags require a character to be specified.
+
 `#take` `(quantity)` `item`<br>
 Synonyms: steal, get, grab, receive, loot<br>
 Adds the specified quantity of item to the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary.
@@ -195,6 +208,9 @@ Synonyms: clearinv, emptyinventory, emptybackpack, clearbackpack, emptygear, cle
 Removes all items from the character's inventory.
 
 # Spells
+
+These hashtags require a character to be specified.
+
 `#learnspell` `spell`<br>
 Synonyms: learnmagic, learnincantation, learnritual, memorizespell, memorizemagic, memorizeincantation, memorizeritual, learnsspell, learnsmagic, learnsincantation, learnsritual, memorizesspell, memorizesmagic, memorizesincantation, memorizesritual, learn<br>
 Adds the specified spell to the character's spellbook. Creates a story card if necessary. Quotes are not necessary.
@@ -212,6 +228,9 @@ Synonyms: spells, listspells, showspells, spelllist, spellcatalog, spellinventor
 Shows the list of spells that the character has learned.
 
 # Locations
+
+These hashtags do not require a character to be specified. It is assumed the entire party is moved from one location to the other.
+
 `#createlocation` `(x)` `(y)` `location_name`<br>
 Synonyms: makelocation, generatelocation, addlocation, createplace, makeplace, generateplace, addplace, createtown, maketown, generatetown, addtown, createvillage, makevillage, generatevillage, addvillage, createcity, makecity, generatecity, addcity, updatelocation, updateplace, updatetown, updatevillage, updatecity<br>
 Creates a location at the given coordinates. If the coordinates are not provided, they are randomized within a range of 10 units from the player's current location. Multiple locations may exist at the same coordinates. A story card is created for the location. Quotes are not necessary.
@@ -237,10 +256,16 @@ Synonyms: eraselocations, deletelocations, resetlocations<br>
 Deletes all discovered locations.
 
 # Danger Zone
+
+These hashtags do not require a character to be specified.
+
 `#reset`<br>
 Synonyms: cleandata, cleardata, resetdata, resetsettings, clearsettings, profile<br>
 Removes all characters and changes all settings to their defaults. Use with caution!
 
 # Other
+
+These hashtags do not require a character to be specified.
+
 `#help`<br>
 The long ass help menu with all the hashtags. I am paid by lines of codes.
