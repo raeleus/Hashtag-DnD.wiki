@@ -23,7 +23,8 @@ The first letter of each location name is used to represent itself on the map.
 
 Let's go to the library:<br>
 `#goto Library`<br>
-We can just go directly there because it's a named location.
+We can just go directly there because it's a named location. You can also type the coordinates:<br>
+`#goto 4 3`
 
 After reading some ancient texts, you learn that there is an undiscovered temple very far away:<br>
 `#createlocation far Ancient Temple`<br>
