@@ -1,3 +1,7 @@
+# Introduction
+This tutorial will teach you how to take full advantage of locations and travelling in Hashtag DnD!
+
+# The Scenario
 Move the party to the coordinates (0,0):<br>
 `#goto 0 0`
 
@@ -8,4 +12,16 @@ You need to stop by the armory. But where is it?<br>
 `#createlocation Armory`<br>
 This creates the armory in a random location close by (within 10 units of where the party is). In this case, it's at (5,3).
 
-Next door 
+Next door to the armory is the library. How convenient!<br>
+`#createlocation 4 3 Library`
+
+Let's see what locations are visible in the map:<br>
+`#map`
+
+Let's go to the library:<br>
+`#goto Library`<br>
+We can just go directly there because it's a named location.
+
+# Additional Thoughts
+
+make an image yourself
