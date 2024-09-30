@@ -281,7 +281,7 @@ These hashtags do not require a character to be specified.
 
 `#reset`<br>
 Synonyms: cleandata, cleardata, resetdata, resetsettings, clearsettings, profile<br>
-Removes all characters and changes all settings to their defaults. Use with caution!
+Removes all characters, locations, and notes. Changes all settings to their defaults. Use with caution!
 
 # Other
 
