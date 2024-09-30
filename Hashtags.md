@@ -233,11 +233,27 @@ These hashtags do not require a character to be specified. It is assumed the ent
 
 `#createlocation` `(x)` `(y)` `location_name`<br>
 Synonyms: makelocation, generatelocation, addlocation, setlocation, createplace, makeplace, generateplace, addplace, setplace, createtown, maketown, generatetown, addtown, settown, createvillage, makevillage, generatevillage, addvillage, setvillage, createcity, makecity, generatecity, addcity, setcity, updatelocation, updateplace, updatetown, updatevillage, updatecity<br>
-Creates a location at the given coordinates. If the coordinates are not provided, they are randomized within a range of 10 units from the player's current location. Multiple locations may exist at the same coordinates. A story card is created for the location. Quotes are not necessary.
+Creates a location at the given coordinates. The coordinates must be integers. If the coordinates are not provided, they are randomized within a range of 10 units from the player's current location. Multiple locations may exist at the same coordinates. A story card is created for the location. Quotes are not necessary.
 
 `#goto` `(x)` `(y)` or `(location_name)`<br>
 Synonyms: gotolocation, golocation, movetolocation, traveltolocation, travellocation, gotoplace, goplace, movetoplace, traveltoplace, travelplace, gototown, gotown, movetotown, traveltotown, traveltown, gotovillage, govillage, movetovillage, traveltovillage, travelvillage, gotocity, gocity, movetocity, traveltocity, travelcity, go, moveto, move, travelto, travel<br>
 Makes the party travel to the location specified by the coordinates or location_name. You must provide at least one or the other. If the location does not exist, it is created at your current coordinates. If you only specify coordinates, you will go to the first location at those coordinates. Quotes are not necessary.
+
+`#gonorth` `(distance)`<br>
+Synonyms: north, goup, up, n<br>
+The party travels north the given distance (an integer). If distance is not specified, it is assumed to be 1.
+
+`#gosouth` `(distance)`<br>
+Synonyms: south, godown, down, s<br>
+The party travels south the given distance (an integer). If distance is not specified, it is assumed to be 1.
+
+`#goeast` `(distance)`<br>
+Synonyms: east, goright, right, e<br>
+The party travels east the given distance (an integer). If distance is not specified, it is assumed to be 1.
+
+`#gowest` `(distance)`<br>
+Synonyms: west, goleft, left, w<br>
+The party travels west the given distance (an integer). If distance is not specified, it is assumed to be 1.
 
 `#getlocation`<br>
 Synonyms: location, getcoordinates, coordinates, getcoords, coords, showlocation<br>
