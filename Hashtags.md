@@ -212,9 +212,29 @@ Synonyms: spells, listspells, showspells, spelllist, spellcatalog, spellinventor
 Shows the list of spells that the character has learned.
 
 # Locations
-`#createlocation` `(x)` `(y)` `location_name`
-Synonyms: makelocation, generatelocation, createplace, makeplace, generateplace, createtown, maketown, generatetown, createvillage, makevillage, generatevillage, createcity, makecity, generatecity, updatelocation, updateplace, updatetown, updatevillage, updatecity
-Creates a location at the given coordinates. If the coordinates are not provided, they are assumed to be (0,0). Quotes are not necessary.
+`#createlocation` `(x)` `(y)` `location_name`<br>
+Synonyms: makelocation, generatelocation, createplace, makeplace, generateplace, createtown, maketown, generatetown, createvillage, makevillage, generatevillage, createcity, makecity, generatecity, updatelocation, updateplace, updatetown, updatevillage, updatecity<br>
+Creates a location at the given coordinates. If the coordinates are not provided, they are randomized within a range of 10 units from the player's current location. Multiple locations may exist at the same coordinates. A story card is created for the location. Quotes are not necessary.
+
+`#goto` `(x)` `(y)` or `(location_name)`<br>
+Synonyms: gotolocation, golocation, movetolocation, traveltolocation, travellocation, gotoplace, goplace, movetoplace, traveltoplace, travelplace, gototown, gotown, movetotown, traveltotown, traveltown, gotovillage, govillage, movetovillage, traveltovillage, travelvillage, gotocity, gocity, movetocity, traveltocity, travelcity, go, moveto, move, travelto, travel<br>
+Makes the characters travel to the location specified by the coordinates or location_name. You must provide at least one or the other. If the location does not exist, it is created at your current coordinates. If you only specify coordinates, you will go to the first location at those coordinates. Quotes are not necessary.
+
+`#getlocation`<br>
+Synonyms: location, getcoordinates, coordinates, getcoords, coords, showlocation<br>
+Returns the coordinates that the player's party is at. It will also list a location if a location was specified when using #goto.
+
+`#showlocations`<br>
+Synonyms: showplaces, showtowns, showvillages, showcities, locations, places, towns, villages, cities<br>
+Shows a list of all discovered locations with their coordinates and their distance from the player's current location.
+
+`#removelocation` `location_name` or `location_number`<br>
+Synonyms: deletelocation, eraselocation, removeplace, deleteplace, eraseplace, removetown, deletetown, erasetown, removevillage, deletevillage, erasevillage, removecity, deletecity, erasecity<br>
+Removes the specified location by location_name or location_number as listed in `#showlocations`. Quotes are not necessary.
+
+`#clearlocations`<br>
+Synonyms: eraselocations, deletelocations, resetlocations<br>
+Deletes all discovered locations.
 
 # Danger Zone
 `#reset`<br>
