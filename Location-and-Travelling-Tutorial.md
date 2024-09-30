@@ -32,6 +32,13 @@ No self respecting adventurer travels south. Let's revise history and change its
 You say "I decree that we shall plunder this temple!" You realize that it will take some time to travel that far, however. Travel a ways, then make camp:<br>
 `#gonorth 10`
 
+If we push the horses, we can go just a little bit more:<br>
+`#gonorth`<br>
+You move north by 1 unit.
+
+After traveling for several days, you've finally made it.
+`#goto Ancient Temple`
+
 
 
 # Additional Thoughts
