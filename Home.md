@@ -1,5 +1,9 @@
 Welcome to Hashtag DnD. This guide will show you the primary usage of the scenario. Make sure to watch [the tutorial video](https://youtu.be/E5TYU7rDaBQ) for a thorough description.
 
+[Complete command list](https://github.com/raeleus/Hashtag-DnD/wiki/Hashtags)
+
+[Location and Traveling Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Location-and-Traveling-Tutorial)
+
 Commands are entered with hashtags. For example, you can roll a die if you type the following:
 `#roll`<br>
 
@@ -30,5 +34,3 @@ To see the full list of hashtags, use `#help`
 If the scenario is having trouble responding to your hashtags, use Story mode. Try not to use Say mode with hash tags, but it works for most commands. Do mode automatically assigns the character name to the character name you set in AID when third person mode is activated.
 
 The provided scenario is very bare bones. This is intended to be the base for your own story development. Look out for future scenarios based on Hashtag DnD!
-
-[Complete command list](https://github.com/raeleus/Hashtag-DnD/wiki/Hashtags)
