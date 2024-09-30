@@ -255,6 +255,10 @@ Removes the specified location by location_name or location_number as listed in 
 Synonyms: eraselocations, deletelocations, resetlocations<br>
 Deletes all discovered locations.
 
+`#map`<br>
+Synonyms: showmap
+Generates an 11x11 ASCII map of the surrounding locations centered at the player location.
+
 # Danger Zone
 
 These hashtags do not require a character to be specified.
