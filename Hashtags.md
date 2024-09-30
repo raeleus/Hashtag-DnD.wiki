@@ -256,7 +256,7 @@ Synonyms: eraselocations, deletelocations, resetlocations<br>
 Deletes all discovered locations.
 
 `#map`<br>
-Synonyms: showmap
+Synonyms: showmap<br>
 Generates an 11x11 ASCII map of the surrounding locations centered at the player location.
 
 # Danger Zone
