@@ -4,6 +4,8 @@ Welcome to Hashtag DnD. This guide will show you the primary usage of the scenar
 
 [Location and Traveling Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Location-and-Traveling-Tutorial)
 
+[Bartering Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Bartering-Tutorial)
+
 Commands are entered with hashtags. For example, you can roll a die if you type the following:
 `#roll`<br>
 
