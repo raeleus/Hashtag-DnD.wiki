@@ -43,7 +43,7 @@ You spot an enchanted necklace. Buy it:<br>
 `buy "enchanted necklace" for 25 gold`<br>
 Quotes are necessary for hashtag parameters when the command can be ambiguous. It prevents the interpreter from trying to buy an "enchanted".
 
-You return to your party. Gift the necklace to your beloved<br>
+You return to your party. Gift the necklace to your beloved:<br>
 `#give Piggy "enchanted necklace"`<br>
 You may freely exchange items between characters within your party.
 
