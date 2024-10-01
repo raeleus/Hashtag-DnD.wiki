@@ -6,7 +6,7 @@ Bartering is an excellent way to test your persuasive prowess. It has real ramif
 
 You find yourself in the marketplace. Many slick deals abound. Check your supplies:<br>
 `#inv`<br>
-The prefab characters come with a variety of equipment.
+The prefab characters come with a variety of equipment. You happen to have 50 gold.
 
 50 gold coins will go a long way unless you have expensive taste. Approach the weapons merchant:<br>
 `"How much for the dagger?"`<br>
