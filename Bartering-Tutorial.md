@@ -50,3 +50,9 @@ You may freely exchange items between characters within your party.
 Despite your generosity, Piggy simply grunts and trots away. How ungrateful!
 
 # Additional Thoughts
+
+I don't personally track every single item I use in an adventure. As in real DnD games, it becomes tedious to count how many arrows and herbs you've collected. However, some players revel in that kind of detail. Play in the way that makes it interesting to you!
+
+To simplify things, you can add some plot essentials like "Gold is the only kind of currency in this world". That will prevent you from going through the trouble of tracking an exchange rate. Or you can make that the entire point of the game. Establish a business and let the others risk their necks for "fame" and "glory".
+
+Managing inventory is a great way to increase the stakes of your adventure. Instead of allowing yourself to call #rest after every battle, make it require 1 ration per character in your party. Traveling from location to location can have a cost too. This balances your absolute power as the author of this story and gives you a reason to barter, plunder, and take on quests. Gotta keep the gold flowing!
