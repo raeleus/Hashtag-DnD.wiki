@@ -65,4 +65,6 @@ Your mad pursuit of power was a folly. Will you find the courage to start over a
 
 # Additional Thoughts
 
-make an image yourself
+You can consider the units used by the locations in this scenario to be whatever unit of measure you want. They could be feet, meters, miles, or even rooms in an endless dungeon. I prefer to consider each unit to be the distance you could travel in one hour. That way, I have a pretty good gauge of how long it would take to travel somewhere and use that in my decision making.
+
+The `#map` feature is limited in range primarily because AID automatically word-wraps long lines. If you want a more immersive map, create one in your favorite drawing app. For example, you can consider 100 pixels to equal 1 game unit and create a grid based on that. Then you can update the image every time you complete a session. You might want to use something like [Inkarnate](https://inkarnate.com/) to make something more intricate.
