@@ -23,7 +23,7 @@ You can use words like "the" and "for" to make it sound more natural. These are 
 You step away from the merchant. Suddenly, you are accosted by a small hooligan.<br>
 The hooligan pleads, `"Spare any coin for a hungry child?"`<br>
 `#donate 1 gold`<br>
-In a thankful tone, `"Thanks mister!"` and pats you on the back as he walks away<br>
+In a thankful tone he says, `"Thanks mister!"` and pats you on the back as he walks away<br>
 There are many synonyms for `#drop` which essentially removes an item/items from your inventory. See the [synonyms listed here](https://github.com/raeleus/Hashtag-DnD/wiki/Hashtags).
 
 You're feeling good about your recent streak of success, however your gold purse runs a little light.<br>
