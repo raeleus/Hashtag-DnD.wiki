@@ -18,7 +18,7 @@ Success! Good thing your character has high Charisma.
 
 It's time to buy the weapon:<br>
 `#buy the dagger for 10 gold`<br>
-You can use words like "the" and "for" to make it sound more natural. These are automatically parsed out by the interpreter. The dagger is added to your inventory and 10 gold is removed.
+You can use words like "the" and "for" to make it sound more natural. These are automatically parsed out by the interpreter. If a quantity isn't specified, it is assumed to be 1. 1 dagger is added to your inventory and 10 gold is removed.
 
 You step away from the merchant. Suddenly, you are accosted by a small hooligan:<br>
 The hooligan pleads, `"Spare any coin for a hungry child?"`<br>
