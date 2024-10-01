@@ -10,7 +10,7 @@ The prefab characters come with a variety of equipment. You happen to have 50 go
 
 50 gold coins will go a long way unless you have expensive taste. Approach the weapons merchant:<br>
 `"How much for the dagger?"`<br>
-The merchant responds: `"Aye, a fine dagger. I'll part with it for 15 gold."`
+The merchant responds, `"Aye, a fine dagger. I'll part with it for 15 gold."`
 
 15 gold is highway robbery! Try to persuade him for a better deal:<br>
 `#try persuasion to get a better deal`<br>
@@ -21,7 +21,18 @@ It's time to buy the weapon:<br>
 You can use words like "the" and "for" to make it sound more natural. These are automatically parsed out by the interpreter.
 
 You step away from the merchant. Suddenly, you are accosted by a small hooligan.<br>
-`"Spare any coin for a humble beggar?"`
+The hooligan pleads, `"Spare any coin for a hungry child?"`<br>
+`#donate 1 gold`<br>
+In a thankful tone, `"Thanks mister!"` and pats you on the back as he walks away<br>
+There are many synonyms for `#drop` which essentially removes an item/items from your inventory. See the [synonyms listed here](https://github.com/raeleus/Hashtag-DnD/wiki/Hashtags).
+
+You're feeling good about your recent streak of success, however your gold purse runs a little light.<br>
+`"Thief! That thief stole my gold!"`<br>
+`#lose all gold`<br>
+The `all` parameter removes the total quantity of the item.
+
+You chase after him. It turns out he is in league with several brigands! Combat ensues and you emerge victorious. Plunder the loot.<br>
+`#take 3 gems`<br>
 
 
 # Additional Thoughts
