@@ -15,9 +15,9 @@ Retrieves a random name from a list of names in the specified gender and genre. 
 Synonyms: notes, viewnotes<br>
 Shows all the notes.
 
-`#note` `message`<br>
+`#note` `(message)`<br>
 Synonyms: takenote<br>
-Adds the specified message as a note. Quotes are not necessary.
+Adds the specified message as a note. If the message is not specified, the last action's text will be saved as a note. Keep in mind that player adventures have a limited amount of state storage (an unspecified amount) so avoid saving too many notes. Quotes are not necessary.
 
 `#clearnotes`<br>
 Removes all notes.
