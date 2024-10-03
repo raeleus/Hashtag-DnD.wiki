@@ -1,6 +1,6 @@
 Welcome to Hashtag DnD. This guide will show you the primary usage of the scenario. Make sure to watch [the tutorial video](https://youtu.be/E5TYU7rDaBQ) for a thorough description.
 
-[Complete command list](https://github.com/raeleus/Hashtag-DnD/wiki/Hashtags)
+[Complete hashtag list](https://github.com/raeleus/Hashtag-DnD/wiki/Hashtags)
 
 [Location and Traveling Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Location-and-Traveling-Tutorial)
 
