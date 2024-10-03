@@ -67,7 +67,15 @@ Decreases the character's health by the specified value. Reaching 0 causes the c
 
 `#rest`<br>
 Synonyms: longrest, shortrest, sleep, nap<br>
-Sets all of the characters' health to their maximums. Use `#shortrest` to only restore half health.
+Sets all of the characters' health to their maximums. Use `#shortrest` to only restore half health. This command increases the day counter and displays the number of days since your adventure began.
+
+`#showday`<br>
+Synonyms: showdate, day, date<br>
+Shows the number of days since your adventure began.
+
+`#setday`<br>
+Synonyms: setdate<br>
+Sets the number of days since your adventure began.
 
 `#setxp` `value`<br>
 Synonyms: setexperience, setexp, setexperiencepoints<br>
