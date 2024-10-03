@@ -16,7 +16,7 @@ Synonyms: notes, viewnotes<br>
 Shows all the notes.
 
 `#note` `(message)`<br>
-Synonyms: takenote<br>
+Synonyms: takenote, setnote, createnote, remember<br>
 Adds the specified message as a note. If the message is not specified, the last action's text will be saved as a note. Keep in mind that player adventures have a limited amount of state storage (an unspecified amount) so avoid saving too many notes. Quotes are not necessary.
 
 `#clearnotes`<br>
@@ -188,7 +188,7 @@ Adds the specified buy_quantity of the buy_item to the character's inventory and
 Just like `#buy`, but with the parameters reversed. Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. The words for, with, the, a, and an are ignored. Quotes are necessary for items with spaces in the name.
 
 `#drop` `(quantity or all|every)` `item`<br>
-Synonyms: remove, discard, leave, dispose, toss, throw, throwaway, trash, donate, eat, consume, use, drink, pay<br>
+Synonyms: remove, discard, leave, dispose, toss, throw, throwaway, trash, donate, eat, consume, use, drink, pay, lose<br>
 Removes the specified quantity of item from the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary.
 
 `#give` `other_character` `(quantity or all|every)` `item`<br>
