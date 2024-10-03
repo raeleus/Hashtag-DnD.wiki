@@ -4,9 +4,20 @@ It's easy to get bored if you don't face adversity. The highs of your experience
 
 # The Scenario
 
-You are a wise, but frail wizard that has stumbled into the crumbling ruins of Elabor. You are accompanied by a well-meaning but gruff Barbara the Barbarian. Together, you will brave the dungeon for fame, riches, and glory.<br>
+You are a wise, but frail wizard that has stumbled into the crumbling ruins of Elabor. You are accompanied by a well-meaning but gruff Barbara the Barbarian. Together, you will brave the dungeon for fame, riches, and glory:<br>
 `You enter the dungeon.`
 
-AID can go through entire storylines without generating foes for you to face. Here, we have the opportunity of taking control of that.
+AID can go through entire storylines without generating foes for you to face if you're not careful. Here, we have the opportunity of taking control of that. You can roll a die to determine if the first room will reward you with treasure, traps, or combat. Let's set the odds for a positive outcome at 15 or greater:<br>
+`#roll`<br>
+Oh no! We got a 5 meaning something bad will happen. We can do further rolls to determine what kind of encounter, but let's cut to the chase. COMBAT!
+
+Roll a d6 to determine how many opponents you will face:<br>
+`#roll d6`<br>
+3 enemies. A manageable number for our party's combined might.
+
+This is our setup and we can let the AI take over here for the details. Type the following:<br>
+`You suddently encounter 3 enemies!`
+
+You could skip all the previous 
 
 # Additional Thoughts
