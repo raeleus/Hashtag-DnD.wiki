@@ -239,6 +239,10 @@ Creates a location at the given coordinates. The coordinates must be integers. I
 Synonyms: gotolocation, golocation, movetolocation, traveltolocation, travellocation, gotoplace, goplace, movetoplace, traveltoplace, travelplace, gototown, gotown, movetotown, traveltotown, traveltown, gotovillage, govillage, movetovillage, traveltovillage, travelvillage, gotocity, gocity, movetocity, traveltocity, travelcity, go, moveto, move, travelto, travel<br>
 Makes the party travel to the location specified by the coordinates or location_name. You must provide at least one or the other. If the location does not exist, it is created at your current coordinates. If you only specify coordinates, you will go to the first location at those coordinates. Quotes are not necessary.
 
+`#goto` `distance` `location_name`<br>
+Synonyms: gotolocation, golocation, movetolocation, traveltolocation, travellocation, gotoplace, goplace, movetoplace, traveltoplace, travelplace, gototown, gotown, movetotown, traveltotown, traveltown, gotovillage, govillage, movetovillage, traveltovillage, travelvillage, gotocity, gocity, movetocity, traveltocity, travelcity, go, moveto, move, travelto, travel<br>
+An alternative of the above. Travels the specified distance towards the location indicated by location name. Quotes are not necessary
+
 `#gonorth` `(distance)`<br>
 Synonyms: north, goup, up, n<br>
 The party travels north the given distance (an integer). If distance is not specified, it is assumed to be 1.
