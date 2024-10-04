@@ -54,7 +54,8 @@ You've defeated the temple and revealed all its secrets. It turns out it was jus
 
 The temple crumbles by your mighty hand. Harnessing the last of its ancient power, you teleport to safety. Where should you go?<br>
 `#showlocations`<br>
-`#teleport Eldrid's haven`
+`#teleport Eldrid's haven`<br>
+You can also just type the number of the location.
 
 You realize that you forgot to destroy the labyrinth. With a snap of your fingers and a reference to the locations listed above, you wish it out of existence:<br>
 `#removelocation 4`
