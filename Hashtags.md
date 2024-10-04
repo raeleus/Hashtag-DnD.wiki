@@ -271,9 +271,9 @@ The party travels west the given distance (an integer). If distance is not speci
 Synonyms: location, getcoordinates, coordinates, getcoords, coords, showlocation<br>
 Returns the coordinates that the party is at. It will also list a location if a location was specified when using #goto.
 
-`#showlocations`<br>
+`#showlocations` `(sort)`<br>
 Synonyms: showplaces, showtowns, showvillages, showcities, locations, places, towns, villages, cities<br>
-Shows a list of all discovered locations with their coordinates and their distance from the party's current location.
+Shows a list of all discovered locations with their coordinates and their distance from the party's current location. If the parameter \"sort\" is added, the locations will be listed by their distance to the party. Note that the location numbers will only be displayed in the unsorted list.
 
 `#removelocation` `location_name` or `location_number`<br>
 Synonyms: deletelocation, eraselocation, removeplace, deleteplace, eraseplace, removetown, deletetown, erasetown, removevillage, deletevillage, erasevillage, removecity, deletecity, erasecity<br>
