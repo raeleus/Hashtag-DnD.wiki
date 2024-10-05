@@ -13,10 +13,10 @@ Oh no! We got a 5 meaning something bad will happen. We can do further rolls to 
 
 Roll a d6 to determine how many opponents you will face:<br>
 `#roll d6`<br>
-3 skeleton enemies. A manageable number for our party's combined might.
+3 enemies. A manageable number for our party's combined might.
 
 This is our setup and we can let the AI take over here for the details. Type the following:<br>
-`You suddently encounter 3 hostile skeleton!`
+`You suddenly encounter 3 hostile skeletons!`
 
 You could skip all the previous steps and just use the built in `#encounter` function:<br>
 `#encounter easy`<br>
@@ -86,4 +86,4 @@ This is how I envisioned combat for Hashtag DnD. This was balanced against the d
 
 An interesting mechanic you can try if your party loses is you can create a new character that has heard about the party's exploits. Make it an objective for this character to investigate or even save your previous group. Using too much deus ex machina cheapens the experience, so make sure there are consequences. Perhaps your party loses their loot or maybe 1 or 2 characters don't make it back. Maybe they have become undead and now your new character is in peril. Roll for it!
 
-You really shouldn't split your party up when playing this scenario or in tabletop DnD for that matter. If you must do so, set any characters who are not actively adventuring with you to 0 health. They won't be included in combat. Don't worry! They aren't dead. They're just sleeping very peacefully, I'm sure...
+You really shouldn't split your party up when playing this scenario or in tabletop DnD for that matter. If you must do so, set any characters who are not actively adventuring with you to 0 health. `#sethealth 0` They won't be included in combat. Don't worry! They aren't dead. They're just sleeping very peacefully, I'm sure...
