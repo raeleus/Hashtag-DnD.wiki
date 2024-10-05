@@ -79,3 +79,9 @@ Critical hit! It's super effective! Skeleton Prime bursts into shower of bones a
 When all opponents are vanquished or when your party is defeated, the winner is announced. Use this opportunity to loot the corpses and rest up. If your party loses, perhaps consider teleporting your party to the local village. Or simply end your game in a brutal, hardcore version of AID. The choice is yours!
 
 # Additional Thoughts
+
+The objective of this combat system is to make it feel like AID can challenge me. I grow sick of winning every battle with very little thought about strategy or character development. Often battles I've made with the AI seemed to go on forever as well. I feel like I'm cheating when I tell the AI, "OK, cut the crap. I won." Hopefully you'll agree that these features address these issues.
+
+This is how I envisioned combat for Hashtag DnD. This was balanced against the difficulty of using AID for such a system. You don't have to use the combat mechanic at all. You can simply come up with your own encounters and use `#attack` to determine the outcome. I want everyone to have freedom of choice.
+
+An interesting mechanic you can try if your party loses is you can create a new character that has heard about the party's exploits. Make it an objective for this character to investigate or even save your previous group. Using too much deus ex machina cheapens the experience, so make sure there are consequences. Perhaps your party loses their loot or maybe 1 or 2 characters don't make it back. Maybe they have become undead and now your new character is in peril. Roll for it!
