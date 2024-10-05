@@ -65,6 +65,10 @@ Increases the character's health by the specified value. It's capped at the char
 Synonyms: hurt, harm, injure<br>
 Decreases the character's health by the specified value. Reaching 0 causes the character to become "unconcious".
 
+`#setac` `value`<br>
+Synonyms: setac, setarmorclass, ac, armorclass<br>
+Sets the armor class of the character. The default is 10
+
 `#rest`<br>
 Synonyms: longrest, shortrest, sleep, nap<br>
 Sets all of the characters' health to their maximums. Use `#shortrest` to only restore half health. This command increases the day counter and displays the number of days since your adventure began.
