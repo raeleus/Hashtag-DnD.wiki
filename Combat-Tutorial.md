@@ -25,4 +25,7 @@ It all depends on how involved you want to be when creating enemies.
 Now it comes to the initiative roll. In DnD, initiative determines the turn order of the characters. Again, you can rile dice, but let's use the built in hashtag<br>
 `#initiative'
 
+#turn
+#flee
+
 # Additional Thoughts
