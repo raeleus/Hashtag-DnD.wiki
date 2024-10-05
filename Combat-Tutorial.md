@@ -20,7 +20,7 @@ This is our setup and we can let the AI take over here for the details. Type the
 
 You could skip all the previous steps and just use the built in `#encounter` function:<br>
 `#encounter easy`<br>
-It all depends on how involved you want to be when creating enemies.
+It all depends on how involved you want to be when creating enemies. Encounter has more to it than just creating some flavored text as you'll see below.
 
 If you haven't already, consider setting your AC or armor class:<br>
 `Barbara #setac 15`<br>
