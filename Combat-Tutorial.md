@@ -18,7 +18,7 @@ Roll a d6 to determine how many opponents you will face:<br>
 This is our setup and we can let the AI take over here for the details. Type the following:<br>
 `You suddenly encounter 3 hostile skeletons!`
 
-You could skip all the previous steps and just use the built in `#encounter` function:<br>
+You could skip all the previous steps and just use the built in `#encounter` hashtag:<br>
 `#encounter easy`<br>
 It all depends on how involved you want to be when creating enemies. Encounter has more to it than just creating some flavored text as you'll see below.
 
@@ -39,7 +39,7 @@ Combat is turn based:<br>
 
 It happens to be that Barbara is first! She is wicked strong:<br>
 `Barbara #attack Skeleton A with her hammy fist for 10 damage`<br>
-Barbara uses her turn to attack the first skeleton. A direct hit! The pitiful skeleton is defeated and is removed from the turn list.
+Barbara uses her turn to attack the first skeleton. Remember to not specify the AC on your own as the Skeleton has a scripted one. A direct hit! The pitiful skeleton is defeated and is removed from the turn list.
 
 When you've completed your turn, don't forget to call the hashtag:
 `#turn`<br>
