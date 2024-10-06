@@ -20,6 +20,8 @@ This is our setup and we can let the AI take over here for the details. Type the
 
 You could skip all the previous steps and just use the built in `#encounter` hashtag:<br>
 `#encounter easy`<br>
+You can specify which list you want to use or you can provide a challenge rating which will roughly select an encounter suitable to a group of 4 at that level.<br>
+`#encounter 3`
 It all depends on how involved you want to be when creating enemies. Encounter has more to it than just creating some flavored text as you'll see below.
 
 If you haven't already, consider setting your AC or armor class:<br>
