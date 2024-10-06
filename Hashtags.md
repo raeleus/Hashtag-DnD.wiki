@@ -303,5 +303,9 @@ Removes all characters, locations, and notes. Changes all settings to their defa
 
 These hashtags do not require a character to be specified.
 
+`#version`
+Synonyms: ver, showversion
+Returns the current version of this scenario.
+
 `#help`<br>
 The long ass help menu with all the hashtags. I am paid by lines of codes.
