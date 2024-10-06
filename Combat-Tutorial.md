@@ -24,7 +24,7 @@ It all depends on how involved you want to be when creating enemies. Encounter h
 
 If you haven't already, consider setting your AC or armor class:<br>
 `Barbara #setac 15`<br>
-By default, characters are created at 10 AC, but you should alter this when you find upgraded armor or learn new abilities.
+By default, characters are created at 10 AC, but you should alter this when you find upgraded armor or increase your dexterity.
 
 Now it comes to the initiative roll. In DnD, initiative determines the turn order of the characters. Again, you can roll dice if you were doing this manually, but let's use the built in hashtag:<br>
 `#initiative`<br>
