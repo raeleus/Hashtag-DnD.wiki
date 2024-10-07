@@ -91,3 +91,5 @@ An interesting mechanic you can try if your party loses is you can create a new 
 You really shouldn't split your party up when playing this scenario or in tabletop DnD for that matter. If you must do so, set any characters who are not actively adventuring with you to 0 health. `#sethealth 0` They won't be included in combat. Don't worry! They aren't dead. They're just sleeping very peacefully, I'm sure...
 
 Try not to rest after every combat. Restoring health that frequently is a cheat. Make it a rule that you can't rest until you complete a dungeon. Or perhaps resting comes at a cost. You need to consume an amount of food in order to rest. Or, you have a loan from the bank that compounds daily. 
+
+If you don't like the output of an enemy's turn during combat, undo it! There is no way I'm going to reproduce every complexity there is to combat, such as saving throws, shields, and resistance. If you receive damage that should have been blocked, just heal your character before you call `#turn`. Make sure to change the flavor text for any spell effect as well.
