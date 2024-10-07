@@ -281,7 +281,7 @@ Shows a list of all discovered locations with their coordinates and their distan
 
 `#removelocation` `location_name` or `location_number`<br>
 Synonyms: deletelocation, eraselocation, removeplace, deleteplace, eraseplace, removetown, deletetown, erasetown, removevillage, deletevillage, erasevillage, removecity, deletecity, erasecity<br>
-Removes the specified location by location_name or location_number as listed in `#showlocations`. Quotes are not necessary.
+Removes the specified location by location_name or location_number as listed in `#showlocations`. To delete multiple locations, type the numbers with spaces or commas between them. This is safer than calling #removenote multiple times because the numbers shift as locations are deleted. Quotes are not necessary.
 
 `#clearlocations`<br>
 Synonyms: eraselocations, deletelocations, resetlocations<br>
