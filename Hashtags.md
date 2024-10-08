@@ -61,9 +61,9 @@ Sets the character's health to specified value. It's capped at the character's m
 Synonyms: mend, restore<br>
 Increases the character's health by the specified value. It's capped at the character's max health.
 
-`#damage` `value`<br>
+`#damage` `(enemy)` `damage` or `dice_roll`<br>
 Synonyms: hurt, harm, injure<br>
-Decreases the character's health by the specified value. Reaching 0 causes the character to become "unconcious".
+Decreases the enemy's health by the specified damage or dice_roll. If an enemy isn't specified, the character calling the command is damaged. Reaching 0 causes the character to become "unconscious".
 
 `#setac` `value`<br>
 Synonyms: setac, setarmorclass, ac, armorclass<br>
