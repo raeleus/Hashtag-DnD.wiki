@@ -130,11 +130,11 @@ Attempts to do the task based on the character's ability/skill against the speci
 
 `#attack` `(ranged)` `(advantage|disadvantage)` `(ac or effortless|easy|medium|hard|impossible)` `target`<br>
 Synonyms: strike, ambush, assault, fireat, fireon<br>
-Attacks the specified target with a melee (the default) or ranged attack. The roll is compared against the specified AC which will determine if the attack succeeds or misses. The parameters can be listed in any order, except the target must be listed last. Quotes are not necessary.
+Attacks the specified target with a melee (the default) or ranged attack. The roll is compared against the specified AC which will determine if the attack succeeds or misses. If the AC is not specified, the default AC or the AC of the opponent in combat will be used. The parameters can be listed in any order, except the target must be listed last. Quotes are not necessary.
 
 `#cast` `(advantage|disadvantage)` `(difficulty_class or effortless|easy|medium|hard|impossible)` `spell` `(target)`<br>
 Synonyms: castspell, castmagic, castincantation, castritual, castsspell, castsmagic, castsincantation, castsritual<br>
-Character will cast the indicated spell if the spell is in their spellbook. It will be a targeted spell if a target is indicated. The roll is modified by the spell casting ability of the character. You may type a phrase without quotes for spell such as "cast fire bolt at the giant chicken". The parameters can be listed in any order, except the target must be listed last. Quotes are not necessary.
+Character will cast the indicated spell if the spell is in their spellbook. It will be a targeted spell if a target is indicated. The roll is modified by the spell casting ability of the character. You may type a phrase without quotes for spell such as "cast fire bolt at the giant chicken". If the difficulty is not specified, the default difficulty or the AC of the opponent in combat will be used. The parameters can be listed in any order, except the target must be listed last. Quotes are not necessary.
 
 # Abilities
 
