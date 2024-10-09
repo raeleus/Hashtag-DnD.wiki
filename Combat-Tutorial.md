@@ -13,7 +13,7 @@ It's much better to use the built in `#encounter` hashtag:<br>
 `#encounter easy`<br>
 You can specify which list you want to use (funny, easy, medium, hard, boss, god) or you can provide a challenge rating which will roughly select a suitable encounter:<br>
 `#encounter 3`
-A level 3 encounter should be good for a group of level 3 characters. It all depends on how involved you want to be when creating enemies. This will generate either a room description or a combat scenario. Let's focus on combat. In this encounter we are facing 3 skeleton warriors and they are up to no good.
+A level 3 encounter should be good for a group of level 3 characters. It all depends on how involved you want to be when creating enemies. This has a chance to generate either a room description or a combat scenario. Let's focus on combat. In this encounter we are facing 3 skeleton warriors and they are up to no good.
 
 Consider setting your AC or armor class:<br>
 `Barbara #setac 15`<br>
