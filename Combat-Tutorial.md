@@ -17,7 +17,7 @@ A level 3 encounter should be good for a group of level 3 characters. It all dep
 
 Consider setting your AC or armor class:<br>
 `Barbara #setac 15`<br>
-By default, characters are created at 10 AC, but you should alter this when you find upgraded armor or increase your dexterity.
+By default, characters are created at 10 AC, but you should alter this when you find upgraded armor or increase your dexterity. AC is how hard it is for enemies to hit you.
 
 Now it comes to the initiative roll. In DnD, initiative determines the turn order of the characters. Let's use the built in hashtag:<br>
 `#initiative`<br>
