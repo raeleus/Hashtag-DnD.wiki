@@ -61,7 +61,7 @@ When combat is complete, you simply take another turn to see who the victor is:<
 `#turn`
 
 One of the skeletons dropped a strange emerald. You reach to rub the dust off of it, but as soon as you touch it a portal opens up! Skeleton Prime appears and he's not happy you killed his brothers.<br>
-`#setupenemy`
+`#setupenemy`<br>
 You can manually add an enemy by calling this hashtag. You'll be guided through a series of questions. At the end, you'll be given the code to create this same enemy again in the future if you want.
 
 Start the new combat round:<br>
