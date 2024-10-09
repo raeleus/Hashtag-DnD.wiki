@@ -28,8 +28,10 @@ Combat is turn based:<br>
 Calling turn for the first time initiates combat mode. There goes any opportunity to negotiate with these guys...
 
 It happens to be that Barbara is first! She is wicked strong:<br>
-`Barbara #attack Skeleton A with her hammy fist for 10 damage`<br>
-Barbara uses her turn to attack the first skeleton. Remember to not specify the AC on your own as the Skeleton has a scripted one. A direct hit! The pitiful skeleton is defeated and is removed from the turn list.
+`Barbara #attacks Skeleton A with her hammy fist for 10 damage`<br>
+Barbara uses her turn to attack the first skeleton. If your character is known to attack more than once per turn, you may do so. With each attack, you can specify the direct damage or list a dice roll to determine the damage:<br>
+`Barbara #attacks Skeleton A with her hammy fist for 2d10+5 damage`<br>
+Remember to not specify the AC on your own as the Skeleton has a scripted one. A direct hit! The pitiful skeleton is defeated and is removed from the turn list.
 
 When you've completed your turn, don't forget to call the hashtag:
 `#turn`<br>
@@ -42,6 +44,7 @@ You have a few choices here. Will you flee?<br>
 `#flee`<br>
 A coward's choice, but perhaps the living coward has more worth than a dead hero. At least make it difficult for yourself to run away.<br>
 `#flee hard`<br>
+This makes the chance of running away incredibly difficult. Failure!
 
 It looks like you have no choice but to press forward:<br>
 `#turn`
@@ -54,21 +57,18 @@ Effective! There is splash damage too. Simply call the hashtag on each affected 
 `#damage 10 Skeleton C`<br>
 The skeleton falls apart.<br>
 `#damage 10 Skeleton A`<br>
-The other explodes into a spectacle of bone fragments and dust
+It staggers and then falls over, lifeless.
 
 When combat is complete, you simply take another turn to see who the victor is:
 `#turn`
 
 One of the skeletons dropped a strange emerald. You reach to rub the dust off of it, but as soon as you touch it a portal opens up! Skeleton Prime appears and he's not happy you killed his brothers.<br>
 `#setupenemy`
-You can manually add an enemy by calling this hashtag. You'll be guided through a series of questions. At the end, you'll be given the code to create this same enemy again in the future.
+You can manually add an enemy by calling this hashtag. You'll be guided through a series of questions. At the end, you'll be given the code to create this same enemy again in the future if you want.
 
 `#initiative`
 `#turn`
-
-Oh no! Skeleton A is going to attack:<br>
-`#turn`<br>
-You are unconscious!
+Oh no! Skeleton Prime is attacking. You are rendered unconscious!
 
 `#turn`<br>
 Barbara is enraged when her companions are down. She is very empathic:<br>
