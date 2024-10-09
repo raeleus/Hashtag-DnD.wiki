@@ -57,7 +57,7 @@ The skeleton falls apart.<br>
 `#damage 10 Skeleton A`<br>
 It staggers and then falls over, lifeless. `#damage` causes direct damage without worrying about a chance to hit roll.
 
-When combat is complete, you simply take another turn to see who the victor is:
+When combat is complete, you simply take another turn to see who the victor is:<br>
 `#turn`
 
 One of the skeletons dropped a strange emerald. You reach to rub the dust off of it, but as soon as you touch it a portal opens up! Skeleton Prime appears and he's not happy you killed his brothers.<br>
