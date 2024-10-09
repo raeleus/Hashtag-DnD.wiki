@@ -33,8 +33,8 @@ Barbara uses her turn to attack the first skeleton. If your character is known t
 `Barbara #attacks Skeleton A with her hammy fist for 2d10+5 damage`<br>
 Remember to not specify the AC on your own as the Skeleton has a scripted one. A direct hit! The pitiful skeleton is defeated and is removed from the turn list.
 
-When you've completed your turn, don't forget to call the hashtag:
-`#turn`<br>
+When you've completed your turn, don't forget to call the hashtag:<br>
+`#turn`
 
 It's Skeleton B's turn now. It attacks:<br>
 `Skeleton B turns to you and swings. You are injured! [1 of 20 health remaining]`<br>
