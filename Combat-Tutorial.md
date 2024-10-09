@@ -71,8 +71,8 @@ Oh no! Skeleton Prime is attacking. You are rendered unconscious!
 
 `#turn`<br>
 Barbara is enraged when her companions are down. She is very empathic:<br>
-`#attack advantage Skeleton Prime for 20 damage`<br>
-Critical hit! It's super effective! Skeleton Prime bursts into shower of bones and dust.
+`#attack advantage Skeleton Prime for 3d10+5 damage`<br>
+Critical hit! It's super effective! Criticals double the damage roll, increasing the total amount of damage. Skeleton Prime bursts into shower of bones and dust.
 
 `#turn`<br>
 When all opponents are vanquished or when your party is defeated, the winner is announced. Use this opportunity to loot the corpses and rest up. If your party loses, perhaps consider teleporting your party to the local village. Or simply end your game in a brutal, hardcore version of AID. The choice is yours!
