@@ -40,16 +40,14 @@ It's Skeleton B's turn now. It attacks:<br>
 `Skeleton B attacks you for 10 damage. You are at 1 health.`<br>
 This is a result of poor planning. You should have rested before entering the dungeon. Now you are close to death.
 
+`#turn`<br>
 You have a few choices here. Will you flee?<br>
 `#flee`<br>
 A coward's choice, but perhaps the living coward has more worth than a dead hero. At least make it difficult for yourself to run away.<br>
 `#flee hard`<br>
-This makes the chance of running away incredibly difficult. Failure!
+This makes the chance of running away incredibly difficult. Failure! It looks like you have no choice but to press forward.
 
-It looks like you have no choice but to press forward:<br>
-`#turn`
-
-It's your turn now. Make this punk pay for what it's done:<br>
+Instead, you decide to make this punk pay for what it's done:<br>
 `#cast "fireball" at Skeleton B for 20 damage`<br>
 The Skeleton is disintegrated into a pile of ash.
 
@@ -66,8 +64,9 @@ One of the skeletons dropped a strange emerald. You reach to rub the dust off of
 `#setupenemy`
 You can manually add an enemy by calling this hashtag. You'll be guided through a series of questions. At the end, you'll be given the code to create this same enemy again in the future if you want.
 
-`#initiative`
-`#turn`
+Start the new combat round:<br>
+`#initiative`<br>
+`#turn`<br>
 Oh no! Skeleton Prime is attacking. You are rendered unconscious!
 
 `#turn`<br>
