@@ -51,11 +51,11 @@ Instead, you decide to make this punk pay for what it's done:<br>
 `#cast "fireball" at Skeleton B for 20 damage`<br>
 The Skeleton is disintegrated into a pile of ash.
 
-Effective! There is splash damage too. Simply call the hashtag on each affected opponent:<br>
+Effective! Fireball should have splash damage too. Simply call the hashtag on each affected opponent:<br>
 `#damage 10 Skeleton C`<br>
 The skeleton falls apart.<br>
 `#damage 10 Skeleton A`<br>
-It staggers and then falls over, lifeless.
+It staggers and then falls over, lifeless. `#damage` causes direct damage without worrying about a chance to hit roll.
 
 When combat is complete, you simply take another turn to see who the victor is:
 `#turn`
