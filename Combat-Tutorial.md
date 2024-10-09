@@ -37,7 +37,7 @@ When you've completed your turn, don't forget to call the hashtag:<br>
 `#turn`
 
 It's Skeleton B's turn now. It attacks:<br>
-`Skeleton B turns to you and swings. You are injured! [1 of 20 health remaining]`<br>
+`Skeleton B attacks you for 10 damage. You are at 1 health.`<br>
 This is a result of poor planning. You should have rested before entering the dungeon. Now you are close to death.
 
 You have a few choices here. Will you flee?<br>
