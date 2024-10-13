@@ -249,7 +249,7 @@ Follow prompts to create an enemy from a template or completely from scratch. It
 Synonyms: startencounter<br>
 Generate an encounter from the specified list. If a list is not specified, it will default to "easy" You can instead provide a number as a challenge rating which will scale encounters from the appropriate list and scale their difficulty."
 
-`#showenemies<br>
+`#showenemies`<br>
 Synonyms: enemies<br>
 Shows the list of current enemies
 
