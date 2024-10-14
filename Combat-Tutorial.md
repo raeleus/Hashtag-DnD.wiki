@@ -1,6 +1,6 @@
 # Introduction
 
-It's easy to get bored if you don't face adversity. The highs of your experience in AID can not be measured without the lows you must endure. Only through combat will you be able to test the limits of your skill and strategy. The outcome of which will determine the fate of your tale dramatically.
+It's easy to get bored if you don't face adversity. The highs of your experience in AID can not be measured without the lows you must endure. Only through combat will you be able to test the limits of your skill and strategy. The outcome of which will determine the fate of your tale dramatically. I recorded a [playthrough](https://youtu.be/8I97SZV7nyY) which highlights a lot of these features.
 
 # The Scenario
 
