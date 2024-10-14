@@ -85,9 +85,9 @@ Sets the number of days since your adventure began.
 Synonyms: setexperience, setexp, setexperiencepoints<br>
 Sets the character's experience to the specified value.
 
-`#addxp` `value`<br>
+`#addxp` `(party)` `value`<br>
 Synonyms: addexperience, addexp, addexperiencepoints, experience, exp, gainxp, gainexperience, xp, experiencepoints<br>
-Increases the character's experience by the specified value. The player is notified if there is a level up.
+Increases the character's experience by the specified value. The player is notified if there is a level up. If the parameter party is specified, xp will be added to the entire party instead. Parameters can be listed in any order.
 
 `#setautoxp` `value`<br>
 Synonyms: autoxp<br>
