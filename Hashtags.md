@@ -61,6 +61,10 @@ Sets the character's health to specified value. It's capped at the character's m
 Synonyms: mend, restore<br>
 Increases the character's health by the specified value. It's capped at the character's max health.
 
+`#healparty` `value` or `dice_roll`<br>
+Synonyms: healcharacters
+Increases the health of all party characters' by the specified value or dice_roll.
+
 `#damage` `value` or `dice_roll` `(enemy)`<br>
 Synonyms: hurt, harm, injure<br>
 Decreases the enemy's health by the specified damage or dice_roll. If an enemy isn't specified, the character calling the command is damaged. Reaching 0 causes the character to become "unconscious". Quotes are not necessary.
