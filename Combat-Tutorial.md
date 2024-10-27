@@ -90,3 +90,5 @@ You really shouldn't split your party up when playing this scenario or in tablet
 Try not to rest after every combat. Restoring health that frequently is a cheat. Make it a rule that you can't rest until you complete a dungeon. Or perhaps resting comes at a cost. You need to consume an amount of food in order to rest. Or, you have a loan from the bank that compounds daily. 
 
 If you don't like the output of an enemy's turn during combat, undo it! There is no way I'm going to reproduce every complexity there is to combat, such as saving throws, shields, and resistance. If you receive damage that should have been blocked, call `#block` before you call `#turn`. Adjust the story as necessary to make this make sense.
+
+Similarly, if you want to repeat the turn, call `#repeatturn`. This is nice if there is supposed to be some effect where the enemy attacks twice or if you called `#block` and want to give it another chance.
