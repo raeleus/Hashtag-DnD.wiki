@@ -39,11 +39,11 @@ Synonyms: biography, summary, character, charactersheet, statsheet<br>
 Shows the character's abilities, skills, spells, inventory, and everything else about this character.
 
 `#renamecharacter` `new_name`<br>
-Synonyms: renameperson
+Synonyms: renameperson<br>
 Renames the character to the new name. All abilities, skills, inventory, etc. will remain the same. Quotes are not necessary.
 
-`#clonecharacter` `new_name`
-Synonyms: clone, cloneperson, copycharacter, copyperson, duplicatecharacter, duplicateperson, dupecharacter, dupeperson
+`#clonecharacter` `new_name`<br>
+Synonyms: clone, cloneperson, copycharacter, copyperson, duplicatecharacter, duplicateperson, dupecharacter, dupeperson<br>
 Copies the abilities, skills, inventory, etc. of the current character to a new character with the name new_name. Quotes are not necessary.
 
 `#setclass` `class`<br>
@@ -62,7 +62,7 @@ Synonyms: mend, restore<br>
 Increases the character's health by the specified value. It's capped at the character's max health.
 
 `#healparty` `value` or `dice_roll`<br>
-Synonyms: healcharacters
+Synonyms: healcharacters<br>
 Increases the health of all party characters' by the specified value or dice_roll.
 
 `#damage` `value` or `dice_roll` `(enemy)`<br>
@@ -156,7 +156,7 @@ Shows the character's list of abilities.
 Synonyms: removestat, deletestat, cancelstat, deleteability, cancelAbility, removestatistic, deletestatistic, cancelstatistic, removeattribute, deleteattribute, cancelattribute<br>
 Removes the ability from the character's list of abilities. Quotes are not necessary.
 
-`#clearabilities`
+`#clearabilities`<br>
 Synonyms: clearstats, clearstatistics, clearattributes<br>
 Removes all abilities from the character.
 
@@ -342,8 +342,8 @@ Removes all characters, locations, and notes. Changes all settings to their defa
 
 These hashtags do not require a character to be specified.
 
-`#version`
-Synonyms: ver, showversion
+`#version`<br>
+Synonyms: ver, showversion<br>
 Returns the current version of this scenario.
 
 `#help`<br>
