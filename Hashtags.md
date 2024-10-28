@@ -249,7 +249,7 @@ Shows the list of spells that the character has learned.
 Synonyms: createenemy<br>
 Follow prompts to create an enemy from a template or completely from scratch. It will be added to the existing encounter if there is one already specified.
 
-`#encounter` `(funny|easy|medium|hard or cr)`<br>
+`#encounter` `(funny|easy|medium|hard|boss|god or cr)`<br>
 Synonyms: startencounter<br>
 Generate an encounter from the specified list. If a list is not specified, it will default to "easy" You can instead provide a number as a challenge rating which will scale encounters from the appropriate list and scale their difficulty."
 
