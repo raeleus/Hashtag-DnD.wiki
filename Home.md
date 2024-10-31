@@ -8,7 +8,7 @@ Welcome to Hashtag DnD. This guide will show you the primary usage of the scenar
 
 [Combat Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Combat-Tutorial)
 
-[Stragedy Trading Card Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Stragedy-Tutorial)
+[Stragedy Trading Card Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Stragedy-Trading-Card-Tutorial)
 
 Commands are entered with hashtags. For example, you can roll a die if you type the following:
 `#roll`<br>
