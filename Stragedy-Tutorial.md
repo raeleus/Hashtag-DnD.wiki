@@ -1,0 +1,2 @@
+# Introduction
+Stragedy is a card game built in universe to incentivize players to collect rare cards, battle the AI, and settle disputes without violence (except when you're caught cheating). This guide will teach you how to play.
