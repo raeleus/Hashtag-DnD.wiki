@@ -29,6 +29,18 @@ Your opponent is quite cunning though. He even has rare, magical cards you've ne
 
 Nothing to worry about. You have a 6 and decide to play it to take the lead again.<br>
 `6`<br>
+That brings your total to 21. That is, 6 * 2 + 9.
 
+Your opponent will not let this stand. He plays a `6`, bringing his total to 24. Glancing at your cards, you decide to play a `7`.<br>
+`7`<br>
+Your total is now 29. This is pretty dangerous because you're at risk of busting (going over 30). However, if you manage to maintain this score you may very well win the game!
+
+His plan is revealed. He was setting you up! He now plays the `q` card on his 6. The queen removes the value of the card from the player and sends it to their opponent. You are now going to bust at a total of 41! Nevertheless, you have an ace up your sleeve (literally).
+
+You must not end your turn on a bust, or else you automatically lose. That's why you play the `a` card on your 6.<br>
+`a6`
+This removes all `6` cards on the battlefield and they return to their respective owner's discard piles.
+
+The opponent is desperate now. Since he has no cards, he can draw 1 card for free. That completes his turn. He obviously didn't expect
 
 # Additional Thoughts
