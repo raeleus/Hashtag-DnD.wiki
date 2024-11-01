@@ -13,8 +13,11 @@ You can buy or sell as many of these cards as you like. You may even come across
 
 The card merchant is happy to play a game with anyone new to Stragedy. He will even give you a new card for free if you manage to defeat him. You decide to take him up on this deal.<br>
 `#playgame`<br>
-Upon your first turn, you are dealt 4 cards: a 5, 7, 7, and 9.
+Upon your first turn, you are dealt 4 cards: a `5`, `7`, `7`, and `9`.
 
-The goal of the game is to get as close to 30 as possible without going over. You can play a single card
+The goal of the game is to get as close to 30 as possible without going over. You can play a single card onto the battlefield, discard a card, or retire to force the end game. You decide to play your 9 card. You just need to type the number or letter of the card:<br>
+`9`
+
+It is then your opponent's turn. With such a high number already on your side of the battlefield, he does not want to fall behind. He plays his `6` card.
 
 # Additional Thoughts
