@@ -72,10 +72,10 @@ Can be played onto any numbered card on your side of the battlefield. That card'
 Can be played onto any numbered card on your side of the battlefield. The Joker adds a number of points to that card to bring your total to 30. The number added is dynamic, allowing you to play more cards. You can no longer retire while this card is in play on your side of the battlefield. You can still bust if your base score exceeds 30 as the Joker only adds points, not subtracts. This extremely rare card is best utilized to defeat cocksure opponents who retire early. Nicknamed the Wild Card.
 
 W (Witch):<br>
-Is played directly to your discard pile. The opponent is forced to play a card directly from their draw pile or a random one chosen from their hand onto the battlefield. If they cannot legally play the card, they must discard their entire hand. Witches are known for making you do things against your better nature.
+Is played directly to your discard pile. The opponent is forced to play a card directly from their draw pile or a random one chosen from their hand onto the battlefield. If they cannot legally play the card, they must discard their entire hand. This is a great way to punish players who like to draw a lot of cards. Witches are known for making you do things against your better nature.
 
 P (Priest):<br>
-Can be played onto any numbered card on your side of the battlefield. The Priest prevents that card from allowing you to bust, subtracting up to the card's value from the total to reach 30. You can think of this as something like the opposite of the Joker.
+Can be played onto any numbered card on your side of the battlefield. The Priest prevents that card from allowing you to bust, subtracting up to the card's value from the total to reach a minimum of 30. You can think of this as something like the opposite of the Joker. Players say the Priest blesses the card its attached to.
 
 B (Brigand):<br>
 Is played directly to your discard pile. Your opponent must discard 5 cards from their draw pile. This limits the cards they can draw and may force them to retire early.
