@@ -43,6 +43,19 @@ The ace removes all of the numbered cards that share this number on the battlefi
 
 The opponent is desperate now. Since he has no cards, he can draw 1 card for free. That completes his turn. He obviously didn't expect you to play such a powerful card.
 
-It is your turn once again. Let's make it our final turn. You're well ahead in points at  and you don't think that your opponent can play any cards that can turn the tide to their favor.
+It is your turn once again. Let's make it our final turn. You're well ahead in points at 16 total and you don't think that your opponent can play any cards that can turn the tide to their favor. You decide to retire.<br>
+`r`<br>
+This puts all your cards from your hand and deck into your discard pile. You can not make any more turns.
+
+After you retire, your opponent will always have one more turn to make a come back. He only has a lousy `2`. Since he obviously can't beat your 16, you win! Congratulations! Add a new random card to your deck as a reward.<br>
+`#addcard`
+
+Now go out there and find a worthy opponent. Try new difficulties to match the skill of the person you meet!<br>
+`#playgame hard`<br>
+Good luck!
+
+# Cards
+
+Numbered cards 2-9:<br>
 
 # Additional Thoughts
