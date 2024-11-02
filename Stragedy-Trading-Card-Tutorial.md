@@ -60,7 +60,7 @@ Numbered cards 2-9:<br>
 These can be played directly to the battlefield to add points to your side.
 
 A (Ace):<br>
-Can be played onto any numbered card on your side of the battlefield. That card and any other cards on both sides of the battlefield that match that number are sent to the discard pile of their respective owners. Nicknamed the Assassin card.
+Can be played onto any numbered card on your side of the battlefield. That card and any other cards on both sides of the battlefield that match that number are sent to the discard pile of their respective owners. Nicknamed the Assassin Card.
 
 J (Jack):<br>
 Can be played onto any numbered card on your side of the battlefield. That card and the Jack are removed and placed into the discard pile. The player then draws a random card from the discard pile and plays another turn. Well known as the best defensive card and the "Jack of all Trades".
@@ -69,6 +69,6 @@ Q (Queen):<br>
 Can be played onto any numbered card on your side of the battlefield. That card's value is removed from your side and added to your opponent's total. This is great for unexpectedly busting your opponent and especially so if its combined with a King. The true power behind the throne.
 
 ? (Joker):<br>
-You can no longer retire while this card is in play on your side of the battlefield.
+Can be played onto any numbered card on your side of the battlefield. The Joker adds a number of points to that card to bring your total to 30. The number added is dynamic, allowing you to play more cards. You can no longer retire while this card is in play on your side of the battlefield. You can still bust if your base score exceeds 30 as the Joker only adds points, not subtracts. This extremely rare card is best utilized to defeat cocksure opponents who retire early. Nicknamed the Wild Card.
 
 # Additional Thoughts
