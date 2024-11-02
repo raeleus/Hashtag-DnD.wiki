@@ -38,9 +38,11 @@ Your total is now 29. This is pretty dangerous because you're at risk of busting
 His plan is revealed. He was setting you up! He now plays the `q` card on his 6. The queen removes the value of the card from the player and sends it to their opponent. You are now going to bust at a total of 41! Nevertheless, you have an ace up your sleeve (literally).
 
 You must not end your turn on a bust, or else you automatically lose. That's why you play the `a` card on your 6.<br>
-`a6`
-This removes all `6` cards on the battlefield and they return to their respective owner's discard piles.
+`a6`<br>
+The ace removes all of the numbered cards that share this number on the battlefield. They return to their respective owner's discard piles.
 
-The opponent is desperate now. Since he has no cards, he can draw 1 card for free. That completes his turn. He obviously didn't expect
+The opponent is desperate now. Since he has no cards, he can draw 1 card for free. That completes his turn. He obviously didn't expect you to play such a powerful card.
+
+It is your turn once again. Let's make it our final turn. You're well ahead in points at  and you don't think that your opponent can play any cards that can turn the tide to their favor.
 
 # Additional Thoughts
