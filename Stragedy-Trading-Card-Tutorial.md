@@ -45,7 +45,7 @@ The opponent is desperate now. Since he has no cards, he can draw 1 card for fre
 
 It is your turn once again. Let's make it our final turn. You're well ahead in points at 16 total and you don't think that your opponent can play any cards that can turn the tide to their favor. You decide to retire.<br>
 `r`<br>
-This puts all your cards from your hand and deck into your discard pile. You can not make any more turns.
+This puts all your cards from your hand and draw pile into your discard pile. You can not make any more turns.
 
 After you retire, your opponent will always have one more turn to make a come back. He only has a lousy `2`. Since he obviously can't beat your 16, you win! Congratulations! Add a new random card to your deck as a reward.<br>
 `#addcard`
@@ -70,5 +70,8 @@ Can be played onto any numbered card on your side of the battlefield. That card'
 
 ? (Joker):<br>
 Can be played onto any numbered card on your side of the battlefield. The Joker adds a number of points to that card to bring your total to 30. The number added is dynamic, allowing you to play more cards. You can no longer retire while this card is in play on your side of the battlefield. You can still bust if your base score exceeds 30 as the Joker only adds points, not subtracts. This extremely rare card is best utilized to defeat cocksure opponents who retire early. Nicknamed the Wild Card.
+
+W (Witch):<br>
+The card is played directly to your discard pile. The opponent is forced to play a card directly from their draw pile or a random one chosen from their hand onto the battlefield. If they cannot legally play the card, they must discard their entire hand. Witches are known for making you do things against your better nature.
 
 # Additional Thoughts
