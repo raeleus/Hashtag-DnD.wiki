@@ -56,7 +56,7 @@ Good luck!
 
 # Cards
 
-Numbered cards 2-9:<br>
+Numbered cards 2-10:<br>
 These can be played directly to the battlefield to add points to your side.
 
 A (Ace):<br>
@@ -68,8 +68,11 @@ Can be played onto any numbered card on your side of the battlefield. That card 
 Q (Queen):<br>
 Can be played onto any numbered card on your side of the battlefield. That card's value is removed from your side and added to your opponent's total. This is great for unexpectedly busting your opponent and especially so if its combined with a King. The true power behind the throne.
 
+K (King):<br>
+Can be played onto any numbered card on your side of the battlefield. That card and any other cards on both sides of the battlefield that match that number are doubled. Multiple kings played on the same card number do not increase the multiplier. Kings have a commanding presence in battle.
+
 ? (Joker):<br>
-Can be played onto any numbered card on your side of the battlefield. The Joker adds a number of points to that card to bring your total to 30. The number added is dynamic, allowing you to play more cards. You can no longer retire while this card is in play on your side of the battlefield. You can still bust if your base score exceeds 30 as the Joker only adds points, not subtracts. This extremely rare card is best utilized to defeat cocksure opponents who retire early. Nicknamed the Wild Card.
+Can be played onto any numbered card on your side of the battlefield. The Joker adds any number of points to that card to bring your total to 30. The number added is dynamic, adjusting automatically as other cards are played. You can no longer retire while this card is in play on your side of the battlefield. You can still bust if your base score exceeds 30 as the Joker only adds points, not subtracts. This extremely rare card is best utilized to defeat cocksure opponents who retire early. Nicknamed the Wild Card.
 
 W (Witch):<br>
 Is played directly to your discard pile. The opponent is forced to play a card directly from their draw pile or a random one chosen from their hand onto the battlefield. If they cannot legally play the card, they must discard their entire hand. This is a great way to punish players who like to draw a lot of cards. Witches are known for making you do things against your better nature.
@@ -81,3 +84,16 @@ B (Brigand):<br>
 Is played directly to your discard pile. Your opponent must discard 5 cards from their draw pile. This limits the cards they can draw and may force them to retire early.
 
 # Additional Thoughts
+
+You can stack multiple special cards onto a number. For instance, if you want to add a `q` to your `k6`, type the following:<br>
+`qk6`<br>
+This is good for setting up your opponent for a bust. A `qk10` can mean they have to cancel up to 20 points in order to avoid a loss.
+
+There are four main strategies for winning: forcing your opponent to bust, retiring early at a high total, forcing your opponent to retire at a low total, and tricking your opponent to retire early. Each of these have multiple successful counter strategies that can be employed. The best decks are diverse, allowing the player to surprise the opponent with a new strategy depending on what's already on the battlefield.
+
+The quickest win I've seen is a `k10` retire. In 6 turns, the opposing player must beat a score of 20. This is a risky strategy because the opposing player can just play a 10 to beat your score. Or they may simply have a joker on hand which was designed for this very purpose.
+
+Generally, you do not want to get too close to 30 early in the game. This allows your enemy to set up for an easy bust. You can still counter a bust by holding onto jacks and queens for emergencies. This is a great way to trick your opponent into thinking they have the advantage.
+
+The Brigand is a weak card for direct wins, however it excels at the game of attrition. A game going back and forth with Queens and Jacks can simply end when your opponent runs out of cards. It's also frustrating for them when you force them to discard cards essential to their carefully planned strategy.
+
