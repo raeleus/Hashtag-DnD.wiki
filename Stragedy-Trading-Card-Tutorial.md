@@ -35,7 +35,7 @@ Your opponent will not let this stand. He plays a `6`, bringing his total to 24.
 `7`<br>
 Your total is now 28. This is pretty dangerous because you're at risk of busting (going over 30). However, if you manage to maintain this score you may very well win the game!
 
-His plan is revealed. He was setting you up! He now plays the `q` card on his 6. The queen removes the value of the card from the player and sends it to their opponent. You are now going to bust at a total of 41! Nevertheless, you have an ace up your sleeve (literally).
+His plan is revealed. He was setting you up! He now plays the `q` card on his 6. The queen removes the value of the card from the player and sends it to their opponent. You are now going to bust at a total of 40! Nevertheless, you have an ace up your sleeve (literally).
 
 You must not end your turn on a bust, or else you automatically lose. That's why you play the `a` card on your 6.<br>
 `a6`<br>
