@@ -85,7 +85,7 @@ Is played directly to your discard pile. Your opponent must discard 5 cards from
 
 # Additional Thoughts
 
-This card game was inspired by the mini games found in Knights of the Old Republic, Witcher 3, and Fallout: New Vegas. I always find it intriguing when developers go the extra mile to make their games have such incredible depth.
+This card game was inspired by the mini games found in Knights of the Old Republic, Witcher 3, Super Mario RPG, and Fallout: New Vegas. I always find it intriguing when developers go the extra mile to make their games have such incredible depth.
 
 You can stack multiple special cards onto a number. For instance, if you want to add a `q` to your `k6`, type the following:<br>
 `qk6`<br>
