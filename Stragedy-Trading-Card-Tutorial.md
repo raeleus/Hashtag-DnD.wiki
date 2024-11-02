@@ -17,7 +17,7 @@ The card merchant is happy to play a game with anyone new to Stragedy. He will e
 `#playgame`<br>
 Upon your first turn, you are dealt 4 cards to your hand: `5`, `7`, `7`, and `9`.
 
-The goal of the game is to get as close to 30 as possible without going over. You can play a single card onto the battlefield, discard a card, or retire to force the end of the game. You decide to play your 9 card. You just need to type the number or letter of the card:<br>
+The goal of the game is to get as close to 30 as possible without going over. You can play a single card onto the battlefield, discard a card, or retire to force the end of the game. You decide to play your 9 card. You just need to type the number of the card:<br>
 `9`<br>
 It is then your opponent's turn. With such a high number already on your side of the battlefield, he does not want to fall behind. He plays his `6` card.
 
