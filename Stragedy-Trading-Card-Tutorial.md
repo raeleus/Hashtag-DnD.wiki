@@ -93,7 +93,12 @@ There are four main strategies for winning: forcing your opponent to bust, retir
 
 The quickest win I've seen is a `k10` retire. In 6 turns, the opposing player must beat a score of 20. This is a risky strategy because the opposing player can just play a 10 to beat your score. Or they may simply have a joker on hand which was designed for this very purpose.
 
-Generally, you do not want to get too close to 30 early in the game. This allows your enemy to set up for an easy bust. You can still counter a bust by holding onto jacks and queens for emergencies. This is a great way to trick your opponent into thinking they have the advantage.
+Generally, you do not want to get too close to 30 early in the game. This allows your enemy to set up for an easy bust. You can still counter a bust by holding onto jacks, aces, and queens for emergencies. This is a great way to trick your opponent into thinking they have the advantage.
 
 The Brigand is a weak card for direct wins, however it excels at the game of attrition. A game going back and forth with Queens and Jacks can simply end when your opponent runs out of cards. It's also frustrating for them when you force them to discard cards essential to their carefully planned strategy.
 
+The Witch is great at forcing your opponent to bust. This is also a counter to players who hold on to special cards to steal victory at the end. Nothing is more satisfying than seeing your opponent play an ace on a card that will not affect you at all.
+
+You might think it's a good idea to stack your deck with a bunch of `10`s, but a counter deck would simply play an `a10` to erase all your gains. If you plan on playing aces, play duplicates of your opponents cards as soon as you get them.
+
+You can play this game with a friend in real life using a standard deck of cards (minus the special cards like the witch). If you want to simulate the deck building aspect of the game, play with two decks and select which 20 cards you are going to play. A standalone version of this game playable online is in the works!
