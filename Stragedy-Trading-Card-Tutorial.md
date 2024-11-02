@@ -33,7 +33,7 @@ That brings your total to 21. That is, 6 * 2 + 9.
 
 Your opponent will not let this stand. He plays a `6`, bringing his total to 24. Glancing at your cards, you decide to play a `7`.<br>
 `7`<br>
-Your total is now 29. This is pretty dangerous because you're at risk of busting (going over 30). However, if you manage to maintain this score you may very well win the game!
+Your total is now 28. This is pretty dangerous because you're at risk of busting (going over 30). However, if you manage to maintain this score you may very well win the game!
 
 His plan is revealed. He was setting you up! He now plays the `q` card on his 6. The queen removes the value of the card from the player and sends it to their opponent. You are now going to bust at a total of 41! Nevertheless, you have an ace up your sleeve (literally).
 
