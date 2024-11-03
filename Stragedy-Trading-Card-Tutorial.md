@@ -91,6 +91,8 @@ You can stack multiple special cards onto a number. For instance, if you want to
 `qk6`<br>
 This is good for setting up your opponent for a bust. A `qk10` can mean they have to cancel up to 20 points in order to avoid a loss.
 
+You can quit the game at any time by typing `f` to forfeit. This counts as a loss, however.
+
 There are four main strategies for winning: forcing your opponent to bust, retiring early at a high total, forcing your opponent to retire at a low total, and tricking your opponent to retire early. Each of these have multiple successful counter strategies that can be employed. The best decks are diverse, allowing the player to surprise the opponent with a new strategy depending on what's already on the battlefield.
 
 The quickest win I've seen is a `k10` retire. In 6 turns, the opposing player must beat a score of 20. This is a risky strategy because the opposing player can just play a 10 to beat your score. Or they may simply have a joker on hand which was designed for this very purpose.
