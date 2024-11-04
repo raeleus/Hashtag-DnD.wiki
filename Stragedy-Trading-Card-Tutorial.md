@@ -78,7 +78,7 @@ W (Witch):<br>
 Is played directly to your discard pile. The opponent is forced to play a card directly from their hand onto the battlefield. If they cannot legally play the card, they must discard their entire hand. This is a great way to punish players who like to draw a lot of cards. Witches are known for making you do things against your better nature.
 
 P (Priest):<br>
-Can be played onto any numbered card on your side of the battlefield. The Priest prevents that card from allowing you to bust, subtracting up to the card's value from the total to reach a minimum of 30. Players say the Priest blesses the card its attached to. To calculate this yourself, add up the totals of all priest cards on your side and subtract that from your total if you go over 30.
+Can be played onto any numbered card on your side of the battlefield. The Priest prevents that card from allowing you to bust, subtracting up to the card's value from the total to reach a minimum of 30. Players say the Priest blesses the card its attached to. To calculate this yourself, add up the totals of all priest cards on your side and subtract that from your total if your total is over 30.
 
 B (Brigand):<br>
 Is played directly to your discard pile. Your opponent must discard 5 cards from their draw pile. This limits the cards they can draw and may force them to retire early.
