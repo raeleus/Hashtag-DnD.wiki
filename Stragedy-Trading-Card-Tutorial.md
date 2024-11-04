@@ -89,7 +89,7 @@ This card game was inspired by the mini games found in Knights of the Old Republ
 
 You can stack multiple special cards onto a number. For instance, if you want to add a `q` to your `k6`, type the following:<br>
 `qk6`<br>
-This is good for setting up your opponent for a bust. A `qk10` can mean they have to cancel up to 20 points in order to avoid a loss.
+This is good for setting up your opponent for a bust. For example, a `qk10` can mean they have to cancel up to 20 points in order to avoid a loss.
 
 You can quit the game at any time by typing `f` to forfeit. This counts as a loss, however.
 
