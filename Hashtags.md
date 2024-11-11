@@ -334,6 +334,22 @@ Deletes all discovered locations.
 Synonyms: showmap<br>
 Generates an 11x11 ASCII map of the surrounding locations centered at the party location. The @ symbol is the party location.
 
+# Stragedy Card Game
+`#basicdeck`<br>
+Synonyms: stragedybasicdeck<br>
+The basic cards necessary to enjoy the Stragedy card game are added to the character's inventory.
+
+`#cardshop`<br>
+Synonyms: stragedyshop, cardstore, stragedystore<br>
+This opens the stragedy card shop where characters can spend gold to purchase cards. The inventory is randomized based on the day.
+
+`#addcard` (`card_name` or `card_rarity`)<br>
+Adds the specified card or randomly generates a card and adds it to the character's inventory. Specifying a rarity (common, rare, epic, legendary) will choose a random card from those lists. Valid card names are a, ace, j, jack, q, queen, k, king, ?, joker, w, witch, p, priest, b, brigand, and any number 2-10.
+
+`#stragedy` `(automatic|effortless|easy|medium|hard|impossible)`<br>
+Synonyms: playgame, game, startgame, begingame, playcards, playstragedy, startstragedy, beginstragedy<br>
+Initiates a game of Stragedy, a card game played against an AI opponent. Specifying a difficulty (default is easy) grants the opponent a corresponding deck. See the guide [here](https://github.com/raeleus/Hashtag-DnD/wiki/Stragedy-Trading-Card-Tutorial).
+
 # Danger Zone
 
 These hashtags do not require a character to be specified.
