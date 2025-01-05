@@ -45,3 +45,6 @@ At this point you should erase all the messages from the minigame so that the co
 Unfortunately for you, opening this door only revealed that there are 10 more locks that need to be picked. It is then you decided that your girlfriend is much happier as a zombie and this was for the best.
 
 # Additional Thoughts
+There should be consequences for not beating the puzzle within the prescribed number of guesses. Consider breaking your lockpicking toolkit or permanently sealing the door.
+
+The Mastermind game has been generalized to fit any sort of need. Futuristic scenarios might focus on hacking instead of lockpicking. This actually could be a stand in for any sort of skill based test. It does well with anything that involves logic or reasoning thematically.
