@@ -350,6 +350,11 @@ Adds the specified card or randomly generates a card and adds it to the characte
 Synonyms: playgame, game, startgame, begingame, playcards, playstragedy, startstragedy, beginstragedy<br>
 Initiates a game of Stragedy, a card game played against an AI opponent. Specifying a difficulty (default is easy) grants the opponent a corresponding deck. See the guide [here](https://github.com/raeleus/Hashtag-DnD/wiki/Stragedy-Trading-Card-Tutorial).
 
+# Lockpicking Minigame
+`#lockpick` `(automatic|effortless|easy|medium|hard|impossible)`<br>
+Synonyms: lockpicking, codebreaker, pick, hack, hacking, mastermind<br>
+Initiates a lockpicking minigame similar to Mastermind where you have to guess the correct combination with a limited number of tries in order to defeat a lock. Specifying a difficulty (default is easy) sets the number of combinations and tries accordingly. See the guide [here]()
+
 # Danger Zone
 
 These hashtags do not require a character to be specified.
