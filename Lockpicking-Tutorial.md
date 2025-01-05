@@ -47,4 +47,8 @@ Unfortunately for you, opening this door only revealed that there are 10 more lo
 # Additional Thoughts
 There should be consequences for not beating the puzzle within the prescribed number of guesses. Consider breaking your lockpicking toolkit or permanently sealing the door.
 
-The Mastermind game has been generalized to fit any sort of need. Futuristic scenarios might focus on hacking instead of lockpicking. This actually could be a stand in for any sort of skill based test. It does well with anything that involves logic or reasoning thematically.
+Make sure to review your previous guesses to narrow down the possible combinations.
+
+The Mastermind game has been generalized to fit any sort of need. Futuristic scenarios might focus on hacking instead of lockpicking. This actually could be a stand in for any sort of skill based test. It does well thematically with anything that involves logic or reasoning.
+
+There are various strategies you can take to resolve the puzzle. This video goes over some of the basic ones: https://www.youtube.com/watch?v=XX5TlB6xT3M
