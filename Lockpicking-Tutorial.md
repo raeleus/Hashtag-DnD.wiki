@@ -1,6 +1,6 @@
 # Introduction
 
-Mastermind is a popular game dating back to the 1970's. It's a great to simulate the difficulty of lockpicking, hacking, or whatever task that requires skill in your adventures. I have implemented a simple rendition of it as a minigame for Hashtag DnD.
+Mastermind is a popular game dating back to the 1970's. It's a great way to simulate the difficulty of lockpicking, hacking, or whatever task that requires skill in your adventures. I have implemented a simple rendition of it as a minigame for Hashtag DnD.
 
 # The Scenario
 
