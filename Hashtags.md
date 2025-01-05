@@ -353,7 +353,7 @@ Initiates a game of Stragedy, a card game played against an AI opponent. Specify
 # Lockpicking Minigame
 `#lockpick` `(automatic|effortless|easy|medium|hard|impossible)`<br>
 Synonyms: lockpicking, codebreaker, pick, hack, hacking, mastermind<br>
-Initiates a lockpicking minigame similar to Mastermind where you have to guess the correct combination with a limited number of tries in order to defeat a lock. Specifying a difficulty (default is easy) sets the number of combinations and tries accordingly. See the guide [here](https://github.com/raeleus/Hashtag-DnD/wiki/Lockpicking-Tutorial)
+Initiates a lockpicking minigame similar to Mastermind where you have to guess the correct combination with a limited number of tries in order to defeat a lock. Specifying a difficulty (default is easy) sets the number of combinations and tries accordingly. See the guide [here](https://github.com/raeleus/Hashtag-DnD/wiki/Lockpicking-Tutorial).
 
 # Danger Zone
 
