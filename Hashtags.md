@@ -244,7 +244,7 @@ Synonyms: spells, listspells, showspells, spelllist, spellcatalog, spellinventor
 Shows the list of spells that the character has learned.
 
 `#spellshop (bard|cleric|druid|paladin|ranger|sorcerer|warlock|wizard) (level) (free)`<br>
-Synonyms:spellstore<br>
+Synonyms: spellstore<br>
 This opens the spell shop where characters can spend gold to purchase new spells. The selection is randomized based on the day and on the character's class and spell level. Full casters, such as bards, clerics, druids, sorcerers, warlocks, and wizards, have spell levels from 0-9. Half casters, such as paladins and rangers, have spell levels from 1-5. Include the argument \"free\" to not require gold to purchase the spell."
 
 # Combat
