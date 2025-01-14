@@ -243,9 +243,9 @@ Removes all spells from the character's spellbook.
 Synonyms: spells, listspells, showspells, spelllist, spellcatalog, spellinventory<br>
 Shows the list of spells that the character has learned.
 
-`#spellshop (bard|cleric|druid|paladin|ranger|sorcerer|warlock|wizard) (level) (free)`<br>
+`#spellshop (bard|cleric|druid|paladin|ranger|sorcerer|warlock|wizard) (level) (free) (all)`<br>
 Synonyms: spellstore<br>
-This opens the spell shop where characters can spend gold to purchase new spells. The selection is randomized based on the day and on the character's class and spell level. Full casters, such as bards, clerics, druids, sorcerers, warlocks, and wizards, have spell levels from 0-9. Half casters, such as paladins and rangers, have spell levels from 1-5. Include the argument \"free\" to not require gold to purchase the spell."
+This opens the spell shop where characters can spend gold to purchase new spells. The selection is randomized based on the day and on the character's class and spell level. Full casters, such as bards, clerics, druids, sorcerers, warlocks, and wizards, have spell levels from 0-9. Half casters, such as paladins and rangers, have spell levels from 1-5. Include the argument \"free\" to not require gold to purchase the spell. Include the argument \"all\" to list all available spells for that level. Otherwise, the list is randomized and a selection of lower level spells are included."
 
 # Combat
 
