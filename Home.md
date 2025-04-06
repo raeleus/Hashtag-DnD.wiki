@@ -6,6 +6,8 @@ Welcome to Hashtag DnD. This guide will show you the primary usage of the scenar
 
 [Bartering Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Bartering-Tutorial)
 
+[Item Shop Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Item-Shop-Tutorial)
+
 [Combat Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Combat-Tutorial)
 
 [Stragedy Trading Card Tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Stragedy-Trading-Card-Tutorial)
