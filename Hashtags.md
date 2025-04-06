@@ -227,6 +227,9 @@ Removes the quantity of item from the character's inventory and adds it to the o
 Synonyms: itemstore<br>
 This opens the items shop where characters can spend gold to purchase new equipment. `default` is a general store with a variety of items and a small chance for magically enhanced loot. The selection is randomized based on the day. Include the argument `free` to not require gold to purchase the item. Include the argument `all` to list all available items. Otherwise, the list is randomized and a small selection of the item list is presented.
 
+`#reward` `(count)` `(default|weapons|armor|tools|gear|common|uncommon|rare|very rare|legendary|artifact)`<br>
+Gives the character a random item selected from the given list. `count` determines how many rewards are drawn (default is 1). The `default` list has a weighted chance of drawing from any of the lists with increasing rarity.
+
 `#renameitem` `original_name` `new_name`<br>
 Synonyms: renameobject, renamegear, renameequipment<br>
 Renames the item indicated by original_name to the new_name. The quantity remains the same. Quotes are necessary for items with spaces in the name.
