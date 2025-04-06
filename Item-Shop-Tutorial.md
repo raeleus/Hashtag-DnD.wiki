@@ -4,7 +4,16 @@ The Item Shop is a general store that you can visit to buy mundane gear and insa
 
 # The Scenario
 
-You've made it to the big city. It's time to spend that life savings on the gear that will launch you into stardom.
+You've made it to the big city. It's time to spend that life savings on the gear that will launch you into stardom:
+
+You can make selections here and your gold will be automatically subtracted the due amount:
+
+Perhaps you want to visit armorer. He has more specific types of gear worth your attention:
+
+Finally, you'll visit the magic shop and peruse their rare magic items:
+
+You are off to your adventure! After you've slain some dragons with the [combat tutorial](), it's time to give yourself a reward:
+
 
 
 # Additional Thoughts
