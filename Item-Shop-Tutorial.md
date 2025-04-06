@@ -24,7 +24,7 @@ The story told you that you found the legendary Club of Hope, but that's not par
 
 And take the Trousers of Destiny while you're at it:
 
-You've done it! And it was all thanks to local small businesses. Don't forget to support your neighborhood game store!
+You've done it! And it was all thanks to the support of local small businesses. Don't forget to support your neighborhood game store!
 
 # Additional Thoughts
 
