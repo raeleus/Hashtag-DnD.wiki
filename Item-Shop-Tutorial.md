@@ -49,6 +49,8 @@ The first argument is the armor class.<br>
 Some armor adds the character's dexterity to their armor class. Use `+d` to denote these.<br>
 `#takearmor 14+dmax2 Half Plate of Leftovers`<br>
 Some armor is even more restrictive with `+dmax2` indicating that only up to two points of dex modifier count toward armor class
+`#takearmor +2 Shield of Smack-Talking`<br>
+Shields add their bonus to another type of armor. The leading `+` sign indicates this. Make sure to equip your regular armor first, then your shield.
 
 You've done it! And it was all thanks to the support of local small businesses. Don't forget to patronize your neighborhood game store!
 
