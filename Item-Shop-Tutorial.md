@@ -12,9 +12,19 @@ Perhaps you want to visit armorer. He has more specific types of gear worth your
 
 Finally, you'll visit the magic shop and peruse their rare magic items:
 
-You are off to your adventure! After you've slain some dragons with the [combat tutorial](), it's time to give yourself a reward:
+Cut the crap, you're only here to cheat and get a specific item for free:
 
+But before you go, you need to equip these new items. This is necessary for weapons and armor:
 
+You are off to your adventure! After you've slain some dragons with the [combat tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Combat-Tutorial), it's time to give yourself a just reward:
+
+In fact, you really owe it to yourself to get the best of the best. Hell, make it three items:
+
+The story told you that you found the legendary Club of Hope, but that's not part of random loot drop. You need to call the takeweapon command:
+
+And take the Trousers of Destiny while you're at it:
+
+You've done it! And it was all thanks to local small businesses. Don't forget to support your neighborhood game store!
 
 # Additional Thoughts
 
