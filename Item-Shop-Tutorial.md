@@ -39,7 +39,7 @@ In fact, you really owe it to yourself to get the best of the best. Hell, make i
 This awards the character multiple items at once from the specified list. The same lists from above apply here.
 
 The story told you that you found the legendary Club of Hope, but that's not part of random loot drop. You need to call the takeweapon command:<br>
-`#takeweapon 3d6 +3 Club of Hope`<br>
+`#takeweapon 3d6 +3 strength Club of Hope`<br>
 If you don't take this step, you will not be able to use `#equip` on it. The first argument is the damage and the second is the modifier to the weapon's accuracy.
 
 And take the Trousers of Destiny while you're at it:<br>
