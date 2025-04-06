@@ -2,6 +2,8 @@
 
 Bartering is an excellent way to test your persuasive prowess. It has real ramifications on your adventure as well. For instance, if you fail to get a good deal on supplies, chances are you're going to run out of rations while on the road. What will an empty stomach and compromised morals drive you to do?
 
+v. 0.6.0 Update: See the [Item Shop Tutorial] for pre-programmed stores, random loot drops, and how to code weapons and armor compatible with `#equip`.
+
 # The Scenario
 
 You find yourself in the marketplace. Many slick deals abound. Check your supplies:<br>
