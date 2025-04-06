@@ -27,7 +27,7 @@ The `free` keyword reduces all the prices to free. Perhaps you have a discount o
 
 But before you go, you need to equip these new items. This is necessary for weapons and armor:<br>
 `#equip greataxe`<br>
-`#equip breastplate`<br.
+`#equip breastplate`<br>
 These commands automatically change your character's hit chance/damage and armor class respectively.
 
 You are off to your adventure! After you've slain some dragons with the [combat tutorial](https://github.com/raeleus/Hashtag-DnD/wiki/Combat-Tutorial), it's time to give yourself a just reward:<br>
