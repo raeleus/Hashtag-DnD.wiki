@@ -196,6 +196,18 @@ These hashtags require a character to be specified.
 Synonyms: steal, get, grab, receive, loot<br>
 Adds the specified quantity of item to the character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary.
 
+`#takeweapon` `damage_dice` `hit_bonus` `ability` `weapon_name`<br>
+Synonyms: stealweapon, getweapon, grabweapon, receiveweapon, lootweapon<br>
+Allows a character to manually add a weapon to their inventory that is compatible with the #equip command. It is highly recommended to use `#itemstore` instead. `damage_dice` is the dice roll (e.g. 1d12+2) used to calculate the damage of the weapon. `hit_bonus` is a positive or negative number that modifies how accurate the weapon is. `ability` is the base ability that is used in conjunction with the weapon. Typically, melee weapons use strength and ranged weapons use dexterity.
+
+`#takearmor` `ac` `weapon_name`<br>
+Synonyms: stealarmor, getarmor, grabarmor, receivearmor, lootarmor<br>
+Allows a character to manually add armor to their inventory that is compatible with the `#equip` command. It is highly recommended to use `#itemstore` instead. `ac` is the armor class or how hard the character is to hit. If you have an item that adds to the current armor class, precede the number with a plus sign (e.g. +2).
+
+`#equip` `weapon_or_armor_name`<br>
+Synonyms: arm, wear<br>
+Equips a weapon or armor and automatically changes the character's damage/weapon proficiency or armor class respectively. `weapon_or_armor_name` must be a weapon or type of armor purchased through `#itemshop` or added to the character inventory through `#takeweapon` or `#takearmor` Shields should be equipped after equipping armor because shield AC is added to the total."
+
 `#buy` `(buy_quantity)` `buy_item` `(sell_quantity)` `sell_item`<br>
 Synonyms: purchase, barter, trade, swap, exchange<br>
 Adds the specified buy_quantity of the buy_item to the character's inventory and also removes the sell_quantity of sell_item. If quantities are omitted, they are assumed to be 1. Quotes are necessary for items with spaces in the name. The words for, with, the, a, and an are ignored.
@@ -210,6 +222,10 @@ Removes the specified quantity of item from the character's inventory. If a quan
 `#give` `other_character` `(quantity or all|every)` `item`<br>
 Synonyms: handover, hand, gift<br>
 Removes the quantity of item from the character's inventory and adds it to the other_character's inventory. If a quantity is omitted, it's assumed to be 1. The words the, a, and an are ignored. Quotes are not necessary for the item.
+
+`#itemshop` `(default|weapons|armor|tools|gear|common|uncommon|rare|very rare|legendary|artifact)` `(free)` `(all)`<br>
+Synonyms: itemstore<br>
+This opens the items shop where characters can spend gold to purchase new equipment. `default` is a general store with a variety of items and a small chance for magically enhanced loot. The selection is randomized based on the day. Include the argument `free` to not require gold to purchase the item. Include the argument `all` to list all available items. Otherwise, the list is randomized and a small selection of the item list is presented.
 
 `#renameitem` `original_name` `new_name`<br>
 Synonyms: renameobject, renamegear, renameequipment<br>
@@ -358,6 +374,11 @@ Initiates a game of Stragedy, a card game played against an AI opponent. Specify
 `#lockpick` `(automatic|effortless|easy|medium|hard|impossible)`<br>
 Synonyms: lockpicking, codebreaker, pick, hack, hacking, mastermind<br>
 Initiates a lockpicking minigame similar to Mastermind where you have to guess the correct combination with a limited number of tries in order to defeat a lock. Specifying a difficulty (default is easy) sets the number of combinations and tries accordingly. See the guide [here](https://github.com/raeleus/Hashtag-DnD/wiki/Lockpicking-Tutorial).
+
+# Memory Minigame
+`#memory` `(automatic|effortless|easy|medium|hard|impossible)`<br>
+Synonyms: matchmaking, matching, matchmaker, match2<br>
+Initiates a memory minigame where you have to flip cards one at a time until you make a matching pair. You only have a set number of turns to finish the game. Specifying a difficulty (default is easy) sets the number of cards and maximum turns accordingly.
 
 # Danger Zone
 
