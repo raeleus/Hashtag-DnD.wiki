@@ -286,6 +286,10 @@ Adds the specified enemy to the list of enemies. health, ac, hitModifier, damage
 `#removeenemy` `name` or `index`<br>
 Removes the enemy as specified by the name or index. To delete multiple enemies, type the numbers with spaces or commas between them. This is safer than calling `#removenote` multiple times because the numbers shift as enemies are deleted. Quotes are not necessary.
 
+`#clearenemies`<br>
+Synonyms: resetenemies, removeenemies<br>
+Removes all allies.
+
 `#initiative`<br>
 Assigns initiative to all characters and enemies. This begins combat.
 
@@ -304,6 +308,25 @@ Reverses the damage that has been inflicted in the last turn. This applies to da
 `#flee` `(difficulty_class or automatic|effortless|easy|medium|hard|impossible)`<br>
 Synonyms: retreat, runaway, endcombat<br>
 Attempt to flee from combat. If the difficulty is not specified, the default difficulty will be used instead.
+
+# Allies
+`#setupally`<br>
+Synonyms: createally<br>
+Follow prompts to create an ally from a template or completely from scratch. It will be added to the existing encounter if there is one already specified.
+
+`#showallies`<br>
+Synonyms: allies<br>
+Shows the list of current allies.
+
+`#addally name health ac hitModifier damage initiative spells`<br>
+Adds the specified ally to the list of allies. health, ac, hitModifier, damage, and initiative can be numbers or dice rolls such as 3d6+5. Type the name in quotes if the name contains a space. The rest of the parameters can be a list of spells. Each spell must be typed in quotes if it has a space. If the spell does damage, write the name and damage roll in the following format: \"Ray of Frost5d10\"
+
+`#removeally name or index`<br>
+Removes the ally as specified by the name or index. To delete multiple allies, type the numbers with spaces or commas between them. This is safer than calling #removeally multiple times because the numbers shift as allies are deleted. Quotes are not necessary.
+
+`#clearallies`<br>
+Synonyms: resetallies, removeallies<br>
+Removes all allies.
 
 # Locations
 
