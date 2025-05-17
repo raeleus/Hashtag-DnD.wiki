@@ -64,6 +64,10 @@ One of the skeletons dropped a strange emerald. You reach to rub the dust off of
 `#setupenemy`<br>
 You can manually add an enemy by calling this hashtag. You'll be guided through a series of questions. At the end, you'll be given the code to create this same enemy again in the future if you want.
 
+Similarly, if you want an NPC character that aids you but you don't necessarily want to directly control them, you can setup an ally.<br>
+`#setupally`<br>
+It will automatically attack enemies when its their turn. We will skip that in our scenario for now.
+
 Start the new combat round:<br>
 `#initiative`<br>
 `#turn`<br>
